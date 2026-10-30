@@ -1,1 +1,23 @@
-Welcome to the Omsi-2-Mapforger wiki!
+# OMSI MapWorks
+
+OMSI MapWorks is a Windows editor for maps of the bus simulator **OMSI 2**. It reads maps straight from your OMSI installation, shows them from above and in 3D, and lets you build roads, junctions, markings, terrain and scenery. Maps are written to work in [openOMSI](https://github.com/openOMSI-org/openOMSI).
+
+**Your original map is never changed.** Edits go into a project next to it, and only *Export to OMSI...* writes a map: a separate copy in its own folder.
+
+## Where to start
+
+- **[Features and Functions](Features-and-Functions)**: everything MapWorks can do and how to use it, tool by tool.
+- **[Getting Started](Features-and-Functions#getting-started)**: open a map, save it as a project, export it.
+- **[Keyboard Shortcuts](Features-and-Functions#keyboard-shortcuts)**: all keys at a glance.
+
+## What you need
+
+- Windows, 64-bit
+- An OMSI 2 installation (MapWorks reads maps, objects and textures from it; nothing of OMSI is included)
+- openOMSI to drive the maps you make (recommended; MapWorks follows openOMSI where it and OMSI 2 differ)
+
+## Good to know
+
+- MapWorks is under active development. See [Limitations](Features-and-Functions#current-limitations) for what it cannot do yet.
+- Objects and road types you make in MapWorks are stored in your installation under `Sceneryobjects\Mapforge\<project>` and `Splines\Mapforge\<project>`, so OMSI and openOMSI find them.
+- MapWorks is free software under the GNU AGPL-3.0.

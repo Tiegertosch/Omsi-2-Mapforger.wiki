@@ -1,0 +1,21 @@
+**[Home](Home)**
+
+**[Features and Functions](Features-and-Functions)**
+- [Getting Started](Features-and-Functions#getting-started)
+- [The Window](Features-and-Functions#the-window)
+- [Viewing a Map](Features-and-Functions#viewing-a-map)
+- [Checking a Map](Features-and-Functions#checking-a-map)
+- [Objects](Features-and-Functions#objects)
+- [Roads](Features-and-Functions#roads)
+- [Road Types](Features-and-Functions#road-types-road-builder)
+- [Junctions](Features-and-Functions#junctions)
+- [Markings](Features-and-Functions#road-markings)
+- [AI Traffic](Features-and-Functions#ai-traffic)
+- [Rows](Features-and-Functions#rows-of-objects)
+- [Terrain](Features-and-Functions#terrain)
+- [Aerial Pictures](Features-and-Functions#aerial-pictures-and-real-terrain)
+- [Map Tiles](Features-and-Functions#map-tiles-and-new-maps)
+- [Chrono Variants](Features-and-Functions#chrono-variants)
+- [Saving and Exporting](Features-and-Functions#saving-and-exporting)
+- [Keyboard Shortcuts](Features-and-Functions#keyboard-shortcuts)
+- [Limitations](Features-and-Functions#current-limitations)

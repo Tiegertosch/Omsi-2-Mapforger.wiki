@@ -2,7 +2,7 @@
 
 OMSI MapWorks is a Windows editor for maps of the bus simulator **OMSI 2**. It reads maps straight from your OMSI installation, shows them from above and in 3D, and lets you build roads, junctions, markings, terrain and scenery. Maps are written to work in [openOMSI](https://github.com/openOMSI-org/openOMSI).
 
-**Your original map is never changed.** Edits go into a project next to it, and only *Export to OMSI...* writes a map: a separate copy in its own folder.
+**Maps of your installation are never changed.** Edits go into a project, and only *Export to OMSI...* writes a map: a separate copy in its own folder. **Maps you make with MapWorks are your own:** they open ready to edit, and their export goes back into their own folder.
 
 ## Where to start
 

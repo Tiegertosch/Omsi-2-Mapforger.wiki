@@ -14,9 +14,17 @@ When MapWorks starts, it offers three ways in:
 | **Open OMSI map** | Opens the `global.cfg` of a map in your OMSI installation to look at it. |
 | **New map** | Starts an empty map with its first tile, based on a map of your installation as a template. |
 
-To **edit** a map, open it and choose **File > Save map project as...**. This writes a small `.omproj` file that points to the map, and a `.workspace` folder beside it where all your changes go. The original map stays exactly as it is.
+MapWorks treats two kinds of maps differently:
 
-When you are done, **File > Export to OMSI...** writes the original map plus your changes as a separate map folder next to the original, named `<Map> (Mapforge)`. That folder is what you drive in openOMSI or OMSI 2.
+| | Maps made with MapWorks | Other maps (base game, add-ons, maps of others) |
+|---|---|---|
+| **Editing** | Open ready to edit, right after *New map* or *Open OMSI map*. | Open to look at; *File > Save map project as...* makes them editable. |
+| **Project** | Made for you under `Documents\OMSI MapWorks\Projects`, or the project you used for the map before. | Saved where you choose. |
+| **Export** | Back into the map's own folder, under its own name. | Into a separate folder next to the original, such as `<Map> (MapWorks)`. |
+
+A **project** is a small `.omproj` file that points to the map, and a `.workspace` folder beside it where all your changes go until you export. **File > Export to OMSI...** then writes the map with your changes, and that is what you drive in openOMSI or OMSI 2.
+
+MapWorks knows its own maps by the file `mapworks-map.txt` it puts in every new map folder; maps made with earlier versions are known by the line "Created with OMSI MapWorks" in their `signalroutes.cfg`.
 
 The **File** menu holds: *New map...*, *Open MapWorks project...*, *Save map project as...*, *Export to OMSI...*, *Open OMSI map...*.
 
@@ -222,9 +230,10 @@ The **Chrono** section of the project browser lists the map's chrono variants.
 
 ## Saving and Exporting
 
-- **Project**: `<Name>.omproj` plus the folder `<Name>.workspace` beside it. Saving is safe: every file is written to a temporary file first.
+- **Project**: `<Name>.omproj` plus the folder `<Name>.workspace` beside it. Saving is safe: every file is written to a temporary file first. Maps made with MapWorks get their project automatically under `Documents\OMSI MapWorks\Projects`.
 - **Lossless**: whatever MapWorks does not understand stays in the files exactly as it was, with its encoding and line endings.
-- **Export**: *File > Export to OMSI...* writes `<Map> (Mapforge)` next to the original map, with a marker file `mapforge-export.txt`. The original map is never written.
+- **Export of a map made with MapWorks**: *File > Export to OMSI...* suggests the map's own folder and name. The new version is built beside the folder first and then put in its place; if that fails, the old version stays. Afterwards the project's workspace is empty again, since the map holds all your changes; undo keeps working.
+- **Export of any other map**: *File > Export to OMSI...* writes `<Map> (MapWorks)` next to the original map, with a marker file `mapforge-export.txt`, and replaces only an earlier MapWorks export there. The original map is never written.
 - **Made objects and road types** live in your OMSI installation under `Sceneryobjects\Mapforge\<project>` and `Splines\Mapforge\<project>`, so OMSI and openOMSI find them. Share them along with an exported map.
 
 ---

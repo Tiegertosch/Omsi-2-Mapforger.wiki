@@ -1,6 +1,7 @@
 **[Home](Home)**
 
 **[Features and Functions](Features-and-Functions)**
+- [Install, Update, Remove](Features-and-Functions#installing-updating-and-removing)
 - [Getting Started](Features-and-Functions#getting-started)
 - [The Window](Features-and-Functions#the-window)
 - [Viewing a Map](Features-and-Functions#viewing-a-map)

@@ -4,6 +4,10 @@ OMSI MapWorks is a Windows editor for maps of the bus simulator **OMSI 2**. It r
 
 **Maps of your installation are never changed.** Edits go into a project, and only *Export to OMSI...* writes a map: a separate copy in its own folder. **Maps you make with MapWorks are your own:** they open ready to edit, and their export goes back into their own folder.
 
+## Install
+
+Download `OMSI-MapWorks-<version>-Setup.exe` from the [latest release](https://github.com/Tiegertosch/Omsi-2-Mapforger/releases/latest) and run it. It installs MapWorks for you alone, without administrator rights, into `%LOCALAPPDATA%\Programs\OMSI MapWorks` unless you choose another folder. See [Installing, Updating and Removing](Features-and-Functions#installing-updating-and-removing).
+
 ## Where to start
 
 - **[Features and Functions](Features-and-Functions)**: everything MapWorks can do and how to use it, tool by tool.

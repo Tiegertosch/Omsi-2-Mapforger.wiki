@@ -4,6 +4,15 @@ This page explains everything OMSI MapWorks can do, in the order you will usuall
 
 ---
 
+## Installing, Updating and Removing
+
+- **Install**: run `OMSI-MapWorks-<version>-Setup.exe` from the [releases](https://github.com/Tiegertosch/Omsi-2-Mapforger/releases). It installs for you alone and needs no administrator rights. The folder is `%LOCALAPPDATA%\Programs\OMSI MapWorks` unless you choose another; a folder that already holds other files gets a folder *OMSI MapWorks* of its own inside it. Tick whether you want a Start menu and a desktop shortcut. Installing over an older version replaces it; projects, maps and settings stay.
+- **Updates**: MapWorks looks for a new release on GitHub when it starts, once a day at most, and tells you only when there is one; *Help > Check for updates...* looks at once. The window shows the new version and its notes. *Install and restart* downloads it, checks it, closes MapWorks, swaps the program files and opens your project again; if a file cannot be replaced, the old version comes back and the status line says why. *Skip this version* stops reminders for that version; untick *Check for updates when MapWorks starts* to look only by hand. If MapWorks may not write into its folder, the window offers the release page instead.
+- **Remove**: in Windows' *Settings > Apps*, choose *OMSI MapWorks > Uninstall*, or run `Uninstall OMSI MapWorks.exe` in its folder. It removes the program, its shortcuts and its entry; your projects, maps and settings stay. A copy of MapWorks that was unpacked by hand rather than installed is left alone: delete its folder yourself.
+- **Without the setup**: the release's `OMSI-MapWorks-<version>-win64.zip` holds the same program; unpack it anywhere and start `OMSIMapWorks.exe`. Updates work there too, as long as MapWorks may write into the folder.
+
+---
+
 ## Getting Started
 
 When MapWorks starts, it offers three ways in:

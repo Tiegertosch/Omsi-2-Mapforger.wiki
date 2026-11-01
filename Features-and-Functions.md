@@ -238,6 +238,15 @@ The **Chrono** section of the project browser lists the map's chrono variants.
 
 ---
 
+## Reporting a Bug
+
+- **Help > Report a bug...** opens a form: a title, what happened, the steps that lead there and what you expected. **Open on GitHub** opens a new issue in your browser with everything filled in: your text, the MapWorks version, Windows, graphics card, processor and memory, the open map and the end of the log. Sign in to GitHub and press *Submit*; nothing is sent before that.
+- **The whole log** cannot travel in the address. MapWorks writes it to `Documents\OMSI MapWorks\Bug reports\<time>` and opens that folder with the file selected: drag it into the issue's text box to attach it.
+- **After a crash**, or after MapWorks hung and had to be ended, the form opens by itself at the next start, titled *MapWorks closed unexpectedly*. It sends the log of that session and Unity's crash report, if there is one.
+- **Privacy**: your Windows user folder shows as `%USERPROFILE%`, and keys of picture sources as `***`. Untick *Attach the log* to send only your text and the system facts.
+
+---
+
 ## Keyboard Shortcuts
 
 | Key | Action |

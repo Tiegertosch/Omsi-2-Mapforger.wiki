@@ -17,5 +17,6 @@
 - [Map Tiles](Features-and-Functions#map-tiles-and-new-maps)
 - [Chrono Variants](Features-and-Functions#chrono-variants)
 - [Saving and Exporting](Features-and-Functions#saving-and-exporting)
+- [Reporting a Bug](Features-and-Functions#reporting-a-bug)
 - [Keyboard Shortcuts](Features-and-Functions#keyboard-shortcuts)
 - [Limitations](Features-and-Functions#current-limitations)

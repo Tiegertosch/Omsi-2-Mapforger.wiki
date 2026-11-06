@@ -11,6 +11,7 @@ Download `OMSI-MapWorks-<version>-Setup.exe` from the [latest release](https://g
 ## Where to start
 
 - **[Features and Functions](Features-and-Functions)**: everything MapWorks can do and how to use it, tool by tool.
+- **[Satellite and Terrain](Satellite-and-Terrain)**: put your map on the Earth, with aerial pictures and real terrain; placing an existing map exactly.
 - **[Getting Started](Features-and-Functions#getting-started)**: open a map, save it as a project, export it.
 - **[Keyboard Shortcuts](Features-and-Functions#keyboard-shortcuts)**: all keys at a glance.
 

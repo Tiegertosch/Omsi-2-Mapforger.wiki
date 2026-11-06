@@ -21,3 +21,14 @@
 - [Reporting a Bug](Features-and-Functions#reporting-a-bug)
 - [Keyboard Shortcuts](Features-and-Functions#keyboard-shortcuts)
 - [Limitations](Features-and-Functions#current-limitations)
+
+**[Satellite and Terrain](Satellite-and-Terrain)**
+- [Before you start](Satellite-and-Terrain#before-you-start)
+- [Quick start](Satellite-and-Terrain#quick-start)
+- [Place tab](Satellite-and-Terrain#place-tab)
+- [Exact place](Satellite-and-Terrain#exact-place)
+- [Fit by two points](Satellite-and-Terrain#fit-by-two-points)
+- [Pictures tab](Satellite-and-Terrain#pictures-tab)
+- [Terrain tab](Satellite-and-Terrain#terrain-tab)
+- [More tab](Satellite-and-Terrain#more-tab)
+- [Questions and answers](Satellite-and-Terrain#questions-and-answers)

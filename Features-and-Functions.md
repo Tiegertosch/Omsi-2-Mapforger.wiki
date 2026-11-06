@@ -206,14 +206,12 @@ Press **G** for the terrain tool, modelled on openMapper:
 
 ## Aerial Pictures and Real Terrain
 
-**View > Satellite and terrain...** (with a project):
+**View > Satellite and terrain...** (with a project). **The full guide with pictures is on its own page: [Satellite and Terrain](Satellite-and-Terrain).** In short, the window has four tabs:
 
-- **Place the map** on the Earth: search a place, or give latitude, longitude and rotation.
-- **Aerial pictures** under the tiles from Esri World Imagery or official orthophotos, without an API key, or from Mapbox, MapTiler or your own tile server with your own key; up to 4096 pixels per tile, with full pictures when zooming in.
-- **Terrain heights** from open elevation data, with the tile edges fitted to each other.
-- **Own pictures**: lay a scan or an old plan over the tiles and line it up by eye.
-- **OpenStreetMap**: a map drawn from OpenStreetMap data with the names of streets and stops.
-- **Opacity** per tile.
+- **Place**: put the map on the Earth. Search a place and click on the world map, then make it exact: pick a reference point and paste its coordinates, set a scale, nudge the map by metres, or **fit two points** of your map to two positions. Pictures you have loaded move along while you adjust.
+- **Pictures**: aerial pictures under the tiles from Esri World Imagery or official orthophotos, without an API key, or from Mapbox, MapTiler or your own tile server with your own key; up to 4096 pixels per tile, with full pictures when zooming in. Opacity for all pictures, and per tile in the inspector.
+- **Terrain**: terrain heights from open elevation data, with the tile edges fitted to each other.
+- **More**: lay your own scan or old plan over the tiles and line it up by eye, add keys and your own tile servers, see and clear the disk space of the zoom copies. A map drawn from OpenStreetMap data, with the names of streets and stops, is one of the sources on the *Pictures* tab.
 
 The pictures stay in your project and are not exported.
 

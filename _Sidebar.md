@@ -1,34 +1,31 @@
 **[Home](Home)**
 
-**[Features and Functions](Features-and-Functions)**
-- [Install, Update, Remove](Features-and-Functions#installing-updating-and-removing)
-- [Getting Started](Features-and-Functions#getting-started)
-- [The Window](Features-and-Functions#the-window)
-- [Viewing a Map](Features-and-Functions#viewing-a-map)
-- [Checking a Map](Features-and-Functions#checking-a-map)
-- [Objects](Features-and-Functions#objects)
-- [Roads](Features-and-Functions#roads)
-- [Road Types](Features-and-Functions#road-types-road-builder)
-- [Junctions](Features-and-Functions#junctions)
-- [Markings](Features-and-Functions#road-markings)
-- [AI Traffic](Features-and-Functions#ai-traffic)
-- [Rows](Features-and-Functions#rows-of-objects)
-- [Terrain](Features-and-Functions#terrain)
-- [Aerial Pictures](Features-and-Functions#aerial-pictures-and-real-terrain)
-- [Map Tiles](Features-and-Functions#map-tiles-and-new-maps)
-- [Chrono Variants](Features-and-Functions#chrono-variants)
-- [Saving and Exporting](Features-and-Functions#saving-and-exporting)
-- [Reporting a Bug](Features-and-Functions#reporting-a-bug)
-- [Keyboard Shortcuts](Features-and-Functions#keyboard-shortcuts)
-- [Limitations](Features-and-Functions#current-limitations)
+**First steps**
+- [Installing, Updating and Removing](Installing-Updating-and-Removing)
+- [Getting Started](Getting-Started)
+- [The Window](The-Window)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
 
-**[Satellite and Terrain](Satellite-and-Terrain)**
-- [Before you start](Satellite-and-Terrain#before-you-start)
-- [Quick start](Satellite-and-Terrain#quick-start)
-- [Place tab](Satellite-and-Terrain#place-tab)
-- [Exact place](Satellite-and-Terrain#exact-place)
-- [Fit by two points](Satellite-and-Terrain#fit-by-two-points)
-- [Pictures tab](Satellite-and-Terrain#pictures-tab)
-- [Terrain tab](Satellite-and-Terrain#terrain-tab)
-- [More tab](Satellite-and-Terrain#more-tab)
-- [Questions and answers](Satellite-and-Terrain#questions-and-answers)
+**Looking at a map**
+- [Viewing a Map](Viewing-a-Map)
+- [Checking a Map](Checking-a-Map)
+- [Satellite and Terrain](Satellite-and-Terrain)
+
+**Building**
+- [Objects](Objects)
+- [Roads](Roads)
+- [Road Types](Road-Types)
+- [Junctions](Junctions)
+- [Road Markings](Road-Markings)
+- [AI Traffic](AI-Traffic)
+- [Rows of Objects](Rows-of-Objects)
+- [Terrain](Terrain)
+- [Map Tiles and New Maps](Map-Tiles-and-New-Maps)
+- [Chrono Variants](Chrono-Variants)
+
+**Finishing and help**
+- [Saving and Exporting](Saving-and-Exporting)
+- [Reporting a Bug](Reporting-a-Bug)
+- [Limitations](Limitations)
+
+**[Features and Functions](Features-and-Functions)** (overview)

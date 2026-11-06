@@ -228,4 +228,4 @@ When you zoom in far, MapWorks shows the **full-size picture** of the tiles near
 - The pictures from a source are covered by that source's terms. Check them before you share pictures or a map made with them.
 - Pictures are not exported with the map; they are for tracing and checking in MapWorks.
 
-[Back to Features and Functions](Features-and-Functions#aerial-pictures-and-real-terrain)
+[Back to Features and Functions](Features-and-Functions)

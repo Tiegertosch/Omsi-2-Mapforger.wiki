@@ -1,0 +1,32 @@
+# Limitations
+
+MapWorks is under active development. This page lists what it cannot do yet, so that you do not look for it.
+
+**On this page:** [Not yet](#not-yet) · [Good to know](#good-to-know)
+
+---
+
+## Not yet
+
+- **Timetables** can be inspected but not edited. The *Routes* view shows them, and the [map check](Checking-a-Map) reads them.
+- **Chrono variants** take objects only. Roads, rules and timetables of a variant cannot be edited yet. See [Chrono Variants](Chrono-Variants).
+- **Parallel roads** are not yet built round a rounded corner into junctions, nor where the road ends on a road, junction or connection point. See [Roads](Roads#parallel-roads).
+- **Two carriageways with their own junctions** need about 30–35 m from carriageway middle to middle. Narrower medians use one road with an island and, if wanted, a left-turn lane. See [Junctions](Junctions).
+- **Tracks** run straight through junctions made in MapWorks. Turning tracks are not made yet.
+- **New maps with real-world coordinates:** the *New map* dialog cannot make a map on the Earth yet. Existing maps that lie on the Earth by themselves (such as Berlin-Spandau) work, and any other map can be placed exactly. See [Satellite and Terrain](Satellite-and-Terrain).
+- **Google pictures** are not offered: Google gives no satellite pictures to accounts billed in the European Economic Area, does not allow storing them, and charges for every session.
+
+---
+
+## Good to know
+
+- **MapWorks writes maps for openOMSI.** Where openOMSI and OMSI 2 differ, openOMSI decides.
+- **Pictures are not exported.** Aerial pictures, your own pictures and their settings stay in your project; they are for tracing and checking in MapWorks.
+- **Heights do not follow a moved map.** If you move or turn a map on the Earth after loading terrain heights, load them again. See [Satellite and Terrain](Satellite-and-Terrain#your-pictures-follow-along).
+- **A map of your installation is never written.** Only an explicit export writes a copy; see [Saving and Exporting](Saving-and-Exporting).
+
+If you find something that is missing and should not be, [report it](Reporting-a-Bug).
+
+---
+
+[Back to Features and Functions](Features-and-Functions)

@@ -13,6 +13,7 @@ Everything OMSI MapWorks can do, with a page for each part. Every tool says in t
 | **[Installing, Updating and Removing](Installing-Updating-and-Removing)** | The setup, updates, uninstalling, and where MapWorks keeps its files. |
 | **[Getting Started](Getting-Started)** | The three ways in, maps made with MapWorks and other maps, projects. |
 | **[The Window](The-Window)** | The parts of the window, the menus, the status line. |
+| **[Project Browser and Inspector](Project-Browser-and-Inspector)** | The two side panels: their tabs, folds and what each shows. |
 | **[Keyboard Shortcuts](Keyboard-Shortcuts)** | All keys at a glance. |
 
 ## Looking at a map
@@ -27,15 +28,16 @@ Everything OMSI MapWorks can do, with a page for each part. Every tool says in t
 
 | Page | What it covers |
 |---|---|
-| **[Objects](Objects)** | Selecting, moving, turning, placing and deleting; the object library. |
+| **[Objects](Objects)** | Selecting, moving, turning, placing, copying and deleting; random heading; the object library. |
+| **[Entry Points](Entry-Points)** | Where a bus starts: making, renaming and deleting entry points. |
 | **[Roads](Roads)** | The road tool, its options, parallel and dual roads. |
 | **[Road Types](Road-Types)** | The road builder: roads of your own, from lanes. |
 | **[Junctions](Junctions)** | Crossroads and T junctions, islands, test junctions. |
 | **[Road Markings](Road-Markings)** | Lines, areas and arrows on a junction; auto markings. |
 | **[AI Traffic](AI-Traffic)** | AI paths, right of way, lane connections, left-turn lanes, traffic rules. |
-| **[Rows of Objects](Rows-of-Objects)** | Lamps, trees and bollards along a road. |
-| **[Terrain](Terrain)** | Brushes, ramps, water, height maps. |
-| **[Map Tiles and New Maps](Map-Tiles-and-New-Maps)** | Starting a map, adding and deleting tiles. |
+| **[Rows of Objects](Rows-of-Objects)** | Lamps, trees, bollards and parking spaces along a road. |
+| **[Terrain](Terrain)** | Brushes, ramps, water, height maps, exporting a tile as a mesh. |
+| **[Map Tiles and New Maps](Map-Tiles-and-New-Maps)** | Starting a map, its settings, adding and deleting tiles. |
 | **[Chrono Variants](Chrono-Variants)** | Maps that change over time: seeing a date, editing a variant. |
 
 ## Finishing and help

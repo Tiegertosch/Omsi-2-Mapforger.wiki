@@ -33,6 +33,7 @@ Rows count from the road's **chain offset**, as openOMSI does.
 | **Heading (°)** | The turn of each object against the road's direction. On the other side of the road the object faces the road the other way round. |
 | **Both sides** | Lays a row on both sides of the road at once. |
 | **Whole road** | A click lays the row along the whole road (switch off to click the start and the end). |
+| **Follow slope** | The objects lie in the surface of the road: they tilt with its gradient and cant instead of standing upright. It suits parking spaces, surface markings and rails; posts and lamps stand better without. |
 
 **R** turns the objects by 15°, **Shift+R** back.
 
@@ -42,7 +43,7 @@ Rows count from the road's **chain offset**, as openOMSI does.
 
 Click an object of a row to **select the row**. Then:
 
-- change its values in the panel and press **Enter**, or
+- change its values in the panel, **Follow slope** included, and press **Enter**, or
 - choose another object in the library to **swap the object** of the whole row, or
 - press **Del** to delete the row.
 

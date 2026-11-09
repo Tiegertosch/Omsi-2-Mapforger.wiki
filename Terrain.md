@@ -4,7 +4,7 @@ Press **G** and shape the ground with brushes: raise hills, dig a lake, lay a ra
 
 ![The terrain tool in 3D, with the brush ring over the ground](images/terrain-tool.jpg)
 
-**On this page:** [The brushes](#the-brushes) · [Ramp](#ramp) · [Water](#water) · [Level ground](#level-ground) · [Height maps](#height-maps) · [Roads stay fitted](#roads-stay-fitted)
+**On this page:** [The brushes](#the-brushes) · [Ramp](#ramp) · [Water](#water) · [Level ground](#level-ground) · [Height maps](#height-maps) · [Exporting the terrain of a tile](#exporting-the-terrain-of-a-tile) · [Roads stay fitted](#roads-stay-fitted)
 
 You need a **project** ([Getting Started](Getting-Started)). Every stroke is one undo step.
 
@@ -39,7 +39,7 @@ Choose **Ramp**, **click where the slope starts and where it ends**: the ground 
 ## Water
 
 - **Lake / river** digs a bed under the water of the tile, or 0.3 m under the ground where the stroke starts, and lays water on the tiles it reaches. **Water depth (m)** sets how deep it digs (1.5 m to begin with). It digs; it never fills.
-- In the **inspector of a tile**, **Add water** gives the tile water at the height you type, and the same field changes the height later. A tile with water can have it removed there. For a tile whose heights were loaded from the world with *Level water* ticked, the field proposes the water surface that was levelled there, with a note; otherwise it proposes a metre under the lowest ground. See [Satellite and Terrain](Satellite-and-Terrain#terrain-tab).
+- In the **Tile tab of the inspector**, **Add water** gives the tile water at the height you type, and the same field changes the height later. A tile with water can have it removed there. For a tile whose heights were loaded from the world with *Level water* ticked, the field proposes the water surface that was levelled there, with a note; otherwise it proposes a metre under the lowest ground. See [Satellite and Terrain](Satellite-and-Terrain#terrain-tab).
 
 ![A lake dug with the Lake / river brush: the water has risen over the houses](images/terrain-lake.jpg)
 
@@ -62,6 +62,14 @@ The *Height map* section of the terrain panel hands the whole ground to another 
   - **Smoothing** averages each pixel with its neighbours: an 8-bit picture has only 256 steps of height, and smoothing hides them.
 
 Roads and objects keep their heights, so it is best to do this before building. Roads fitted to the terrain are fitted again.
+
+---
+
+## Exporting the terrain of a tile
+
+To use the ground of one tile in a 3D program, select the tile and press **Export terrain as .x...** in the *Tile* tab of the inspector. Choose where to save it. MapWorks writes the ground **as the map shows it**, with the roads fitted into it, as a **DirectX text mesh** (`.x`): 61 × 61 points with normals and texture coordinates over the tile, x east, y up, z north, the origin at the tile's south-west corner. The status line says how many points and triangles were written and the lowest and highest height.
+
+The button is not there for a tile without terrain.
 
 ---
 

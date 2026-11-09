@@ -31,6 +31,8 @@ Every tool has a key, shown under its name in the toolbar. This page lists them 
 | Key | What it does |
 |---|---|
 | **Ctrl+Z** / **Ctrl+Y** | Undo / Redo |
+| **Ctrl+C** / **Ctrl+V** | Copy the selected objects / put the copies down |
+| **Ctrl+D** | Copy the selected objects and put the copies 5 m aside |
 | **Ctrl+click** | Add an object to the selection, or remove it |
 | **Ctrl+drag** on empty space | Select all objects in a box |
 | **Alt** while dragging a road end | Keep the joint free of kinks |
@@ -45,8 +47,8 @@ Every tool has a key, shown under its name in the toolbar. This page lists them 
 | **Esc** | Step back, then leave the tool. In the road tool it ends the road. |
 | **Y** | In the markings tool: the next style in the tab you are on |
 | **Del** | In the markings tool: delete the selected line, area or arrow. In the rows tool: delete the selected row |
-| **R** | While placing an object: turn the preview |
-| **Shift+click** | While placing an object: keep placing |
+| **R** | While placing an object, an entry point or a paste: turn the preview |
+| **Shift+click** | While placing or pasting: keep going |
 
 ---
 

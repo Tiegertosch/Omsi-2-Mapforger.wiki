@@ -2,7 +2,7 @@
 
 OMSI maps can change over time: road works that start on a date and end on another, a building that is there from 1990 on. These are **chrono variants**. MapWorks shows the map as it looks on any date, and lets you make and change variants.
 
-![The Chrono section of the project browser, with a date and the variants of the map](images/chrono-section.png)
+![The Chrono tab of the project browser, with a date and the variants of the map](images/chrono-section.png)
 
 **On this page:** [Seeing a date](#seeing-a-date) · [Making a variant](#making-a-variant) · [Editing a variant](#editing-a-variant) · [What a variant cannot take yet](#what-a-variant-cannot-take-yet)
 
@@ -10,12 +10,12 @@ OMSI maps can change over time: road works that start on a date and end on anoth
 
 ## Seeing a date
 
-The **Chrono** section of the project browser lists the map's chrono variants and their dates.
+The **Chrono** tab of the project browser lists the map's chrono variants and their dates.
 
 1. Type a **date** (`yyyy-mm-dd`) and press **Show**. The map is drawn as it looks then: variants that are active on that day apply.
 2. **Base map** goes back to the map without any variant.
 
-The section says which variants are active, and that this view is read-only.
+The tab says which variants are active, and that this view is read-only.
 
 ---
 
@@ -29,11 +29,15 @@ Press **New variant...** and give it a name and a start date, and an end date if
 
 **Edit** next to a variant opens it. While you edit, the status line says *Editing the chrono variant ...*.
 
-![Editing a variant: the Chrono section says which variant is open for editing](images/chrono-edit.jpg)
+![Editing a variant: the Chrono tab says which variant is open for editing](images/chrono-edit.jpg)
 
 Everything you change goes into the variant's own **change lists**, written the way OMSI's own variants do. The base map stays as it is. All changes go into the project like any others, and **Ctrl+Z** undoes them (**Ctrl+Y** redoes).
 
 **Base map** in the project browser ends editing.
+
+### Days
+
+While a variant is open for editing, the Chrono tab shows its **first and last day** as fields. Change them and press **Apply days**. If the day you are looking at no longer falls inside them, the map is shown on the new first day again and the undo steps are cleared.
 
 ### Objects
 
@@ -65,7 +69,7 @@ With the **road tool** you can build new roads in a variant, for example a diver
 
 ### Lines
 
-The **Chrono** section lists *Lines switched off by this variant*. A ticked line is switched off from the variant's first day on; unticked, it keeps running. The status line says which lines the variant switches off.
+The **Chrono** tab lists *Lines switched off by this variant*. A ticked line is switched off from the variant's first day on; unticked, it keeps running. The status line says which lines the variant switches off.
 
 ---
 

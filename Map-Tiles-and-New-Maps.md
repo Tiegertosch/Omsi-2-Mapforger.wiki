@@ -4,7 +4,7 @@ An OMSI map is made of square **tiles**. This page covers how to start a new map
 
 ![The New map dialog](images/newmap-dialog.png)
 
-**On this page:** [A new map](#a-new-map) · [Adding a tile](#adding-a-tile) · [Deleting a tile](#deleting-a-tile) · [Tile size](#tile-size)
+**On this page:** [A new map](#a-new-map) · [Changing the settings of a map](#changing-the-settings-of-a-map) · [Adding a tile](#adding-a-tile) · [Deleting a tile](#deleting-a-tile) · [Tile size](#tile-size)
 
 ---
 
@@ -24,6 +24,18 @@ The dialog has these parts:
 | **Ground texture (all tiles)** | Pick one of the ground textures of your installation, shown as small pictures, for all tiles. Without a choice the template's ground stays. |
 
 Press **Create**. The map opens ready to edit, and a project is made for it under `Documents\OMSI MapWorks\Projects`. Maps you make with MapWorks are yours: they export back into their own folder ([Saving and Exporting](Saving-and-Exporting)).
+
+---
+
+## Changing the settings of a map
+
+Open the **Map** tab of the project browser and press **Map settings...**. The dialog is the one of a new map, filled with the values the map has **now**: name and description in OMSI, the side traffic keeps to, how busy cars and passengers are, rail, years, money, tickets, seasons and the ground texture. Change what you want and press **Apply**; everything you leave alone stays as it is.
+
+- The changes go into the **project copy** of the map's `global.cfg` and into its export; the original map is not changed. You need a project ([Getting Started](Getting-Started)).
+- **Cars** and **Passengers** multiply the map's daily curve by the factor. 1.00× leaves it as it is; apply it again and it multiplies again.
+- **Seasons** *As now* keeps the seasons; **Ground texture** keeps the map's ground until you pick one for all tiles.
+- Changing the side traffic keeps to writes **only the switch**. Roads and AI paths that exist stay as they are.
+- The map settings have **no undo step**.
 
 ---
 

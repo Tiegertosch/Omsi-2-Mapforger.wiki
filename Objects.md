@@ -4,7 +4,7 @@ Houses, trees, signs, street furniture: everything you place on a map is an **ob
 
 ![The object library with the objects used in this map](images/objects-library.jpg)
 
-**On this page:** [The tools](#the-tools) · [Selecting](#selecting) · [Moving](#moving) · [Turning](#turning) · [The object library](#the-object-library) · [Placing](#placing) · [Attached objects](#attached-objects) · [Deleting](#deleting) · [Across tile borders](#across-tile-borders)
+**On this page:** [The tools](#the-tools) · [Selecting](#selecting) · [Moving](#moving) · [Turning](#turning) · [The object library](#the-object-library) · [Placing](#placing) · [Random heading](#random-heading) · [Copying and pasting](#copying-and-pasting) · [Attached objects](#attached-objects) · [Models only the editor shows](#models-only-the-editor-shows) · [Deleting](#deleting) · [Across tile borders](#across-tile-borders)
 
 You need a **project** to change objects ([Getting Started](Getting-Started)). Every change can be undone with Ctrl+Z and redone with Ctrl+Y.
 
@@ -24,7 +24,7 @@ You need a **project** to change objects ([Getting Started](Getting-Started)). E
 
 ## Selecting
 
-- **Click** an object to select it. The inspector shows its values: position, height, heading, pitch and bank.
+- **Click** an object to select it. The inspector shows its values: position, height, heading, pitch and bank; see [Project Browser and Inspector](Project-Browser-and-Inspector).
 - **Ctrl+click** adds an object to the selection or removes it.
 - **Ctrl+drag** on empty space selects every object in a box.
 - Dragging one selected object **moves all of them**. Several objects **turn together round their middle**.
@@ -37,7 +37,7 @@ Pick **Move** (W). Arrows appear on the selection: drag one to move along that a
 
 ![Two objects selected with the Move tool](images/objects-move.jpg)
 
-You can also type values in the inspector: **X**, **Y**, **Height**, **Heading**, **Pitch** and **Bank**, then press *Apply*. With several objects selected the inspector offers *Level ground under them* and *Delete*.
+You can also type values in the inspector: **X**, **Y**, **Height**, **Heading**, **Pitch** and **Bank**, then press *Apply*. With several objects selected the inspector offers *Level ground under them*, *Randomize headings* (see below) and *Delete*.
 
 ---
 
@@ -71,11 +71,37 @@ Objects are added at the end of their tile's file, so nothing else in the map sh
 
 ---
 
+## Random heading
+
+Tick **Random heading** in the object library, and every object you put down gets a heading of its own. Trees and bushes look more natural that way. The heading field shows the heading the next object will get.
+
+To turn objects that stand already, select them and press **Randomize headings** in the inspector: each gets a new random heading, as one undo step. Positions stay as they are.
+
+---
+
+## Copying and pasting
+
+- **Ctrl+C** copies the selected objects, with the objects attached to them.
+- **Ctrl+V** shows the copies as outlines at the pointer. **R** turns them together, a click puts them down, **Shift+click** keeps them in hand for more, **Esc** stops.
+- **Ctrl+D** copies and puts the copies **5 m aside** at once.
+
+The copies keep their labels (the text of a stop sign or a line plate), pitch and bank, rules and attached objects, all with new IDs. They can land in another tile. A paste is **one undo step** and happens all or not at all. With *Random heading* ticked, each object of the pasted group gets a heading of its own.
+
+**Junctions made by MapWorks cannot be copied**, because each has its own object file; the status line says how many were left out. In a [chrono variant](Chrono-Variants) only the objects themselves are pasted, without attached objects and rules.
+
+---
+
 ## Attached objects
 
 Signs, lamp heads and similar objects **snap to the attachment points** of masts and other objects when you place them near one. They are saved as attached objects of the one they snap to.
 
-Select an attached object, or any object, and the inspector shows **Change type...** (choose another object in the library; place, orientation and labels stay) and **Labels** (the text lines of a sign or plate; **Apply labels** writes them). Both also work in a [chrono variant](Chrono-Variants).
+Select an attached object, or any object, and the *Type and labels* group of the inspector shows **Change type...** (choose another object in the library; place, orientation and labels stay) and **Labels** (the text lines of a sign or plate; **Apply labels** writes them). Both also work in a [chrono variant](Chrono-Variants).
+
+---
+
+## Models only the editor shows
+
+Some objects are made for OMSI's editor and the game does not show them: the box of an [entry point](Entry-Points), bus stop markers, car parks and sound fields. MapWorks draws them see-through, as OMSI's own editor does, so you can find and place them.
 
 ---
 

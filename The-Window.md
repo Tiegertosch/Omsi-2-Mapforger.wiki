@@ -13,10 +13,10 @@ The map fills the whole window. Everything else floats over it and can be folded
 | # | Part | What it does |
 |---|---|---|
 | 1 | **Menu bar** | *File*, *Edit*, *View*, *Tools* and *Help*. |
-| 2 | **Project browser** (left) | The map's name, its tiles with their objects and splines, the chrono variants and general information. A tile marked *edited* has changes in your project. Click a tile to select it; fold the panel away with the arrow at its top. |
+| 2 | **Project browser** (left) | The map's name and counts, with tabs below them: *Tiles*, *Map*, *Entries*, *Chrono*, *Lines* and *Paths*. A tile marked *edited* has changes in your project. Click a tile to select it; fold the panel away with the arrow at its top. See [Project Browser and Inspector](Project-Browser-and-Inspector). |
 | 3 | **The map** | Your map from above or in 3D. It is where you select, drag and draw. |
 | 4 | **View bar** (top right of the map) | *Fit* shows the whole map, the minus and plus zoom out and in, and the buttons *Textures*, *3D*, *Routes* and *Paths* switch those views on and off. |
-| 5 | **Inspector** (right) | What you selected, with its values, connection points, AI paths and rules. Change a value in its field and press *Apply*. |
+| 5 | **Inspector** (right) | What you selected, or the tile, in two tabs (*Selection* and *Tile*), with folding groups for types, heights, cant, traffic rules and AI paths. Change a value in its field and press *Apply*. See [Project Browser and Inspector](Project-Browser-and-Inspector). |
 | 6 | **Toolbar** (bottom) | The editing tools, each with its key. Only finished tools are shown. The active tool is orange. |
 | 7 | **Status line** (bottom) | What just happened, and what a click will do next. |
 

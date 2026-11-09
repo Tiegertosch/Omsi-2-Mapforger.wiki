@@ -13,7 +13,7 @@ AI cars, buses, trucks and pedestrians follow **paths** that come with roads and
 **Paths** in the view bar shows the AI paths of roads and objects. Roads, footpaths and tracks have their own colours, with arrows for the direction and a wider line for the right of way.
 
 - Path ends that nothing joins are **red**.
-- The project browser gets a section **AI paths**, with the roads, footpaths and rail and how many of each have an open end. **Next open end** jumps to the next one.
+- The **Paths** tab of the [project browser](Project-Browser-and-Inspector) lists the roads, footpaths and rail and how many of each have an open end. **Next open end** jumps to the next one.
 - Click a path: the inspector shows its element, the path and its rules.
 
 ---
@@ -72,7 +72,8 @@ With **Paths** on, select a road or a junction. **Traffic rules** in the inspect
 
 - a **speed limit** (km/h),
 - the amount of **traffic**: default, none, low, half, high,
-- whether **AI cars**, **AI buses** and **AI trucks** may use them.
+- whether **AI cars**, **AI buses** and **AI trucks** may use them,
+- **No overtaking** (on road lanes): nobody drives over to the oncoming half of the road to pass there, as with a solid centre line.
 
 The numbers 0, 1, 2, ... are the lanes; **All** is every lane, and you can click single lanes instead. The button at the bottom (*Apply to 20 lanes*) writes the rules. **Ctrl+click** on the map adds more road pieces to the selection; **Whole road** takes every piece between two junctions. Bus lanes of your own road types keep AI cars out by themselves ([Road Types](Road-Types)).
 

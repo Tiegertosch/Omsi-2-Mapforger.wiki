@@ -4,6 +4,7 @@
 - [Installing, Updating and Removing](Installing-Updating-and-Removing)
 - [Getting Started](Getting-Started)
 - [The Window](The-Window)
+- [Project Browser and Inspector](Project-Browser-and-Inspector)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 
 **Looking at a map**
@@ -13,6 +14,7 @@
 
 **Building**
 - [Objects](Objects)
+- [Entry Points](Entry-Points)
 - [Roads](Roads)
 - [Road Types](Road-Types)
 - [Junctions](Junctions)

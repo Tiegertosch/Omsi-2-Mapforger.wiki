@@ -76,6 +76,8 @@ With **Paths** on, select a road or a junction. **Traffic rules** in the inspect
 
 The numbers 0, 1, 2, ... are the lanes; **All** is every lane, and you can click single lanes instead. The button at the bottom (*Apply to 20 lanes*) writes the rules. **Ctrl+click** on the map adds more road pieces to the selection; **Whole road** takes every piece between two junctions. Bus lanes of your own road types keep AI cars out by themselves ([Road Types](Road-Types)).
 
+In a [chrono variant](Chrono-Variants) the rules and the right of way are written into the variant instead of the base map.
+
 ![Traffic rules in the inspector](images/ai-rules.png)
 
 ---

@@ -16,6 +16,7 @@ Download `OMSI-MapWorks-<version>-Setup.exe` from the [latest release](https://g
 - **[Features and Functions](Features-and-Functions)**: every part of MapWorks, with a page for each.
 - **[Satellite and Terrain](Satellite-and-Terrain)**: put your map on the Earth, with aerial pictures and real terrain; placing an existing map exactly.
 - **[Keyboard Shortcuts](Keyboard-Shortcuts)**: all keys at a glance.
+- **[Languages](Languages)**: eight interface languages, and how to add or correct one.
 
 ## What you need
 

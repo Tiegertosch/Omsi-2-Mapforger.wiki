@@ -63,6 +63,8 @@ Select a road piece (a *spline*) and handles appear:
 - Roads of different widths that meet get a **transition piece** between them.
 - **Delete spline** in the inspector removes the selected road piece.
 
+In a [chrono variant](Chrono-Variants) you can build new roads, change the type of a piece and delete a piece for the days the variant applies; the base map stays as it is.
+
 ---
 
 ## Dual roads

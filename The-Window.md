@@ -26,7 +26,7 @@ The map fills the whole window. Everything else floats over it and can be folded
 
 | Menu | What is in it |
 |---|---|
-| **File** | *New map...*, *Open MapWorks project...*, *Save map project as...*, *Export to OMSI...*, *Open OMSI map...* (see [Getting Started](Getting-Started)). |
+| **File** | *New map...*, *Open MapWorks project...*, *Save map project as...*, *Export to OMSI...*, *Open OMSI map...* (see [Getting Started](Getting-Started)), and **Settings...** for the interface language (see [Languages](Languages)). |
 | **Edit** | *Place object*, *Delete selection*, *Fit terrain to built roads again*, *Create test junction / T junction / crossroads from road profile*, *Undo* and *Redo*. |
 | **View** | The project browser, the inspector, **Satellite and terrain...** (see [Satellite and Terrain](Satellite-and-Terrain)) and the legend of colours. |
 | **Tools** | **Map check** (see [Checking a Map](Checking-a-Map)). |

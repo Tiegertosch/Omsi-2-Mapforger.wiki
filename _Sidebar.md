@@ -24,6 +24,7 @@
 - [Chrono Variants](Chrono-Variants)
 
 **Finishing and help**
+- [Languages](Languages)
 - [Saving and Exporting](Saving-and-Exporting)
 - [Reporting a Bug](Reporting-a-Bug)
 - [Limitations](Limitations)

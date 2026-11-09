@@ -75,6 +75,8 @@ Objects are added at the end of their tile's file, so nothing else in the map sh
 
 Signs, lamp heads and similar objects **snap to the attachment points** of masts and other objects when you place them near one. They are saved as attached objects of the one they snap to.
 
+Select an attached object, or any object, and the inspector shows **Change type...** (choose another object in the library; place, orientation and labels stay) and **Labels** (the text lines of a sign or plate; **Apply labels** writes them). Both also work in a [chrono variant](Chrono-Variants).
+
 ---
 
 ## Deleting

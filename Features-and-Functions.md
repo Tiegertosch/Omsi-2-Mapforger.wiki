@@ -36,13 +36,14 @@ Everything OMSI MapWorks can do, with a page for each part. Every tool says in t
 | **[Rows of Objects](Rows-of-Objects)** | Lamps, trees and bollards along a road. |
 | **[Terrain](Terrain)** | Brushes, ramps, water, height maps. |
 | **[Map Tiles and New Maps](Map-Tiles-and-New-Maps)** | Starting a map, adding and deleting tiles. |
-| **[Chrono Variants](Chrono-Variants)** | Maps that change over time. |
+| **[Chrono Variants](Chrono-Variants)** | Maps that change over time: seeing a date, editing a variant. |
 
 ## Finishing and help
 
 | Page | What it covers |
 |---|---|
 | **[Saving and Exporting](Saving-and-Exporting)** | Projects, export, made objects and road types. |
+| **[Languages](Languages)** | The eight interface languages and how to add or correct one. |
 | **[Reporting a Bug](Reporting-a-Bug)** | The bug form, the log, crashes, privacy. |
 | **[Limitations](Limitations)** | What MapWorks cannot do yet. |
 

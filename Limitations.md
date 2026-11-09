@@ -24,6 +24,7 @@ MapWorks is under active development. This page lists what it cannot do yet, so 
 - **Pictures are not exported.** Aerial pictures, your own pictures and their settings stay in your project; they are for tracing and checking in MapWorks.
 - **Heights do not follow a moved map.** If you move or turn a map on the Earth after loading terrain heights, load them again. See [Satellite and Terrain](Satellite-and-Terrain#your-pictures-follow-along).
 - **Languages:** the interface comes in eight languages; only English and German are written by hand, the rest are machine translations. Error messages that come from reading or writing OMSI files stay English. See [Languages](Languages).
+- **Levelled water:** loading terrain heights lays lakes, rivers, docks and the sea flat (see [Satellite and Terrain](Satellite-and-Terrain#terrain-tab)). Each body of water has one surface, so a long river that really falls is too flat over some kilometres, and rivers that OpenStreetMap only has as a line stay as the data has them.
 - **A map of your installation is never written.** Only an explicit export writes a copy; see [Saving and Exporting](Saving-and-Exporting).
 
 If you find something that is missing and should not be, [report it](Reporting-a-Bug).

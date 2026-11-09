@@ -143,13 +143,16 @@ Under the map, a line names the source of the pictures you see, as the sources a
 
 ![The Terrain tab after loading heights for one tile only: its neighbours step at the edge](images/satellite-terrain-edges.png)
 
-Terrain heights come from open data (Mapzen Terrain Tiles on AWS Open Data: SRTM, USGS 3DEP, GMTED2010, ETOPO1, Copernicus EU-DEM and others), one height every 5 m.
+Terrain heights come from open data (Mapzen Terrain Tiles on AWS Open Data: SRTM, USGS 3DEP, GMTED2010, ETOPO1, Copernicus EU-DEM and others), one height every 5 m. Single pixels that stand far off their neighbours (a pit of 200 m, say) are replaced by the median of their neighbours; every other height stays as it is.
 
 - **Load heights only** loads the heights for every tile without the pictures. The heights replace the shaped ground of those tiles; **Ctrl+Z takes them back** in one step. Roads you have built are fitted to the new ground.
 - **Relative: the middle tile's mean height is 0 m** takes the mean height of the middle tile off all heights, since most OMSI maps lie near 0 m. Turn it off to keep the height above the sea. The line below says what was taken off, for example *Taken off: 704.89 m*. It is kept, so tiles you load later meet the earlier ones.
+- **Level water** lays water flat, because the elevation data is often wrong over water: flat blocks tens of metres too high, or deep pits. MapWorks looks up lakes, rivers, docks and the sea (coastlines) in OpenStreetMap and lays each body of water flat: its surface is taken from its banks, and the bed lies 1.5 m under the surface, like the bed of the Lake / river brush. One body of water gets one surface, the same in every tile. It is ticked to begin with. When the heights are loaded the message names the surface, for example *water levelled: 1 body with the surface at 2.1 m*. It needs a connection to OpenStreetMap; if there is none, the heights load as they are and the message says so.
 - **Raise all by (m)** adds a height to everything.
 - **Smoothing (m)** smooths each height with its neighbours over that many metres (10 to begin with); 0 for none.
 - **Measure again** measures the middle tile's mean height anew the next time you load. Tiles loaded before may then step at their edges.
+
+The water itself is not added to the tiles. In the inspector of a tile, **Add water** proposes the surface of the levelled water for tiles that have some (see [Terrain](Terrain#water)).
 
 If you load heights for only some tiles, their neighbours still have their old ground and **step** at the shared edge. The footer then says, for example, *4 tile(s) beside the loaded heights were not loaded: the ground steps at their edge.*
 
@@ -211,6 +214,8 @@ When you zoom in far, MapWorks shows the **full-size picture** of the tiles near
 
 **The map's tiles do not all get pictures.** The *Source* may have no pictures at that place. Choose *The sharpest here* or another source. Tiles outside the source's area stay without pictures.
 
+**The ground at the water is jagged, or there is a deep pit.** That is in the elevation data. Load the heights again with *Level water* ticked. A tile that still looks wrong can be shaped with the [Terrain](Terrain) brushes.
+
 **Heights do not match the pictures after I moved the map.** The heights stay where they were loaded. Load them again with *Load heights only*.
 
 **The pictures take much room.** Pictures and their smaller copies stay in your project; the zoom copies live in the cache folder and are limited to 2 GB (see [Disk space](#disk-space)). Lower *Picture of a tile* for fewer pixels.
@@ -224,6 +229,7 @@ When you zoom in far, MapWorks shows the **full-size picture** of the tiles near
 - Pictures and heights come from the internet; without a connection only what is already in the project and in the cache can be shown.
 - The place is a flat approximation around the reference point: it is exact there and good to decimetres a few kilometres away. Very large maps may need *Fit by two points* with two points far apart.
 - Terrain heights have a 5 m grid and come from open data of varying detail, so small features such as embankments are not in them.
+- *Level water* gives each body of water one surface: a long river that really falls is too flat over some kilometres, and rivers that OpenStreetMap only has as a line are not levelled.
 - Moving the map moves the pictures at once but not the heights; load the heights again after moving.
 - The pictures from a source are covered by that source's terms. Check them before you share pictures or a map made with them.
 - Pictures are not exported with the map; they are for tracing and checking in MapWorks.

@@ -39,7 +39,7 @@ Choose **Ramp**, **click where the slope starts and where it ends**: the ground 
 ## Water
 
 - **Lake / river** digs a bed under the water of the tile, or 0.3 m under the ground where the stroke starts, and lays water on the tiles it reaches. **Water depth (m)** sets how deep it digs (1.5 m to begin with). It digs; it never fills.
-- In the **inspector of a tile**, **Add water** gives the tile water at the height you type, and the same field changes the height later. A tile with water can have it removed there.
+- In the **inspector of a tile**, **Add water** gives the tile water at the height you type, and the same field changes the height later. A tile with water can have it removed there. For a tile whose heights were loaded from the world with *Level water* ticked, the field proposes the water surface that was levelled there, with a note; otherwise it proposes a metre under the lowest ground. See [Satellite and Terrain](Satellite-and-Terrain#terrain-tab).
 
 ![A lake dug with the Lake / river brush: the water has risen over the houses](images/terrain-lake.jpg)
 

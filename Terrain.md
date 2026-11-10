@@ -75,7 +75,9 @@ The button is not there for a tile without terrain.
 
 ## Roads stay fitted
 
-Roads built with **Fit terrain** keep their ground. After you change the terrain, **Edit > Fit terrain to built roads again** fits the ground to them anew.
+Roads built with **Fit terrain** keep their ground. The ground follows the **cant** of a road too: beside its high side it rises, beside its low side it falls, so no edge is left in the ground. Changing the heights or the cant of such a road fits the ground again.
+
+After you change the terrain, **Edit > Fit terrain to built roads again** fits the ground to them anew. Use it once as well for roads that got their cant before version 1.1.4. In a map made with MapWorks, this works for all roads you built, also after an export.
 
 ---
 

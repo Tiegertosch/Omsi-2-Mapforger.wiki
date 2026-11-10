@@ -28,7 +28,7 @@ Everything OMSI MapWorks can do, with a page for each part. Every tool says in t
 
 | Page | What it covers |
 |---|---|
-| **[Objects](Objects)** | Selecting, moving, turning, placing, copying and deleting; random heading; the object library. |
+| **[Objects](Objects)** | Selecting, moving, turning, placing, copying and deleting; random heading; variable parents; the object library. |
 | **[Entry Points](Entry-Points)** | Where a bus starts: making, renaming and deleting entry points. |
 | **[Roads](Roads)** | The road tool, its options, parallel and dual roads. |
 | **[Road Types](Road-Types)** | The road builder: roads of your own, from lanes. |

@@ -4,7 +4,7 @@ Houses, trees, signs, street furniture: everything you place on a map is an **ob
 
 ![The object library with the objects used in this map](images/objects-library.jpg)
 
-**On this page:** [The tools](#the-tools) · [Selecting](#selecting) · [Moving](#moving) · [Turning](#turning) · [The object library](#the-object-library) · [Placing](#placing) · [Random heading](#random-heading) · [Copying and pasting](#copying-and-pasting) · [Attached objects](#attached-objects) · [Models only the editor shows](#models-only-the-editor-shows) · [Deleting](#deleting) · [Across tile borders](#across-tile-borders)
+**On this page:** [The tools](#the-tools) · [Selecting](#selecting) · [Moving](#moving) · [Turning](#turning) · [The object library](#the-object-library) · [Placing](#placing) · [Random heading](#random-heading) · [Copying and pasting](#copying-and-pasting) · [Attached objects](#attached-objects) · [Variable parent](#variable-parent) · [Models only the editor shows](#models-only-the-editor-shows) · [Deleting](#deleting) · [Across tile borders](#across-tile-borders)
 
 You need a **project** to change objects ([Getting Started](Getting-Started)). Every change can be undone with Ctrl+Z and redone with Ctrl+Y.
 
@@ -59,6 +59,7 @@ Press **3** or choose **Objects** in the toolbar.
 - **Search** finds objects by name.
 - A **preview** shows each object. Click the star to make it a favourite.
 - **Hide DLC objects** leaves out objects that need an add-on.
+- A long tab shows its objects page by page: **Show … more of …** at the end adds the next page. The search lists its hits a moment after your last key, so typing stays quick even with many add-ons and a lot of community content.
 
 ---
 
@@ -85,7 +86,7 @@ To turn objects that stand already, select them and press **Randomize headings**
 - **Ctrl+V** shows the copies as outlines at the pointer. **R** turns them together, a click puts them down, **Shift+click** keeps them in hand for more, **Esc** stops.
 - **Ctrl+D** copies and puts the copies **5 m aside** at once.
 
-The copies keep their labels (the text of a stop sign or a line plate), pitch and bank, rules and attached objects, all with new IDs. They can land in another tile. A paste is **one undo step** and happens all or not at all. With *Random heading* ticked, each object of the pasted group gets a heading of its own.
+The copies keep their labels (the text of a stop sign or a line plate), pitch and bank, rules and attached objects, all with new IDs. They do not keep a [variable parent](#variable-parent): a copied traffic light would otherwise still belong to the crossing it was copied from. They can land in another tile. A paste is **one undo step** and happens all or not at all. With *Random heading* ticked, each object of the pasted group gets a heading of its own.
 
 **Junctions made by MapWorks cannot be copied**, because each has its own object file; the status line says how many were left out. In a [chrono variant](Chrono-Variants) only the objects themselves are pasted, without attached objects and rules.
 
@@ -96,6 +97,23 @@ The copies keep their labels (the text of a stop sign or a line plate), pitch an
 Signs, lamp heads and similar objects **snap to the attachment points** of masts and other objects when you place them near one. They are saved as attached objects of the one they snap to.
 
 Select an attached object, or any object, and the *Type and labels* group of the inspector shows **Change type...** (choose another object in the library; place, orientation and labels stay) and **Labels** (the text lines of a sign or plate; **Apply labels** writes them). Both also work in a [chrono variant](Chrono-Variants).
+
+---
+
+## Variable parent
+
+Some objects show or run the data of another element, their **variable parent**. A traffic light names its crossing this way (its first label is the number of the light), a departure display its bus stop.
+
+Select the object and open the **Variable parent** group of the inspector. It says where the object takes its data from, such as *Takes its data from object #12 (…)*, or *No variable parent.*
+
+- **Set**: type the ID of the parent into *Parent ID* and press *Set*. An empty field takes the parent away.
+- **Pick in map**: click the object that becomes the parent. **Esc** stops. Attached objects and rows of objects can be given by their ID.
+- **Show parent** selects the parent in the map.
+- **Remove** takes the parent away.
+
+Each change is **one undo step**. The parent must lie in the same tile or in a tile next to it. An attached object has the same row under *Attached objects*. While the parent is named by an object, MapWorks will not delete it; the [map check](Checking-a-Map) says when a parent is missing.
+
+MapWorks does not check whether the parent is the right kind of element, such as a crossing or a stop. In a [chrono variant](Chrono-Variants) the group is not there.
 
 ---
 

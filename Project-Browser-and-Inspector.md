@@ -40,6 +40,7 @@ The selected object, spline or group, with its values in compact rows: **X**, **
 | Group | What is in it |
 |---|---|
 | **Type and labels** | *Change type...* and the text lines of an object; see [Objects](Objects#attached-objects). |
+| **Variable parent** | The element an object takes its data from, such as the crossing of a traffic light; see [Objects](Objects#variable-parent). |
 | **Heights** | The heights of both ends of a spline. |
 | **Cant and skew** | The banking and skew of a spline; see [Roads](Roads#changing-roads). |
 | **Texture and mirroring** | *Mirrored* and *Tex. offset* of a spline; see [Roads](Roads#changing-roads). |

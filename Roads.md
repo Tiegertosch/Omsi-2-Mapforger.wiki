@@ -24,7 +24,7 @@ While you point, a preview shows the road before you click; it turns red where i
 
 ## Choosing a road
 
-The road menu lists all road profiles (`.sli`) of your installation, with a picture of each, in tabs: *In map*, *Favorites*, *My roads* (your own road types), *One-way*, *2 lanes*, *3-4 lanes*, *5+ lanes*, *Median*, *Rail*, *Paths* and *Other*. **Search all roads...** finds a road by name; the star on a picture makes it a favourite.
+The road menu lists all road profiles (`.sli`) of your installation, with a picture of each, in tabs: *In map*, *Favorites*, *My roads* (your own road types), *One-way*, *2 lanes*, *3-4 lanes*, *5+ lanes*, *Median*, *Rail*, *Paths* and *Other*. **Search all roads...** finds a road by name; the star on a picture makes it a favourite. The **folder button** chooses which folders of *Splines* the menu reads; see [Objects](Objects#choosing-the-folders).
 
 **New road type...** opens the road builder, where you make a road of your own; see [Road Types](Road-Types).
 

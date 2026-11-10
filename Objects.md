@@ -4,7 +4,7 @@ Houses, trees, signs, street furniture: everything you place on a map is an **ob
 
 ![The object library with the objects used in this map](images/objects-library.jpg)
 
-**On this page:** [The tools](#the-tools) · [Selecting](#selecting) · [Moving](#moving) · [Turning](#turning) · [The object library](#the-object-library) · [Placing](#placing) · [Random heading](#random-heading) · [Copying and pasting](#copying-and-pasting) · [Attached objects](#attached-objects) · [Variable parent](#variable-parent) · [Models only the editor shows](#models-only-the-editor-shows) · [Deleting](#deleting) · [Across tile borders](#across-tile-borders)
+**On this page:** [The tools](#the-tools) · [Selecting](#selecting) · [Moving](#moving) · [Turning](#turning) · [The object library](#the-object-library) · [Choosing the folders](#choosing-the-folders) · [Placing](#placing) · [Random heading](#random-heading) · [Copying and pasting](#copying-and-pasting) · [Attached objects](#attached-objects) · [Variable parent](#variable-parent) · [Models only the editor shows](#models-only-the-editor-shows) · [Deleting](#deleting) · [Across tile borders](#across-tile-borders)
 
 You need a **project** to change objects ([Getting Started](Getting-Started)). Every change can be undone with Ctrl+Z and redone with Ctrl+Y.
 
@@ -60,6 +60,16 @@ Press **3** or choose **Objects** in the toolbar.
 - A **preview** shows each object. Click the star to make it a favourite.
 - **Hide DLC objects** leaves out objects that need an add-on.
 - A long tab shows its objects page by page: **Show … more of …** at the end adds the next page. The search lists its hits a moment after your last key, so typing stays quick even with many add-ons and a lot of community content.
+
+### Choosing the folders
+
+The **folder button** at the top of the object library (or **File > Object and spline folders...**) lists the folders of your installation: those right below *Sceneryobjects* and *Splines*, and below *Mapforge* one folder for each project with the junctions, road types and objects MapWorks made for it.
+
+- **Untick** the folders you do not need, such as add-ons for other maps or the junctions of other projects, and press **Apply**. MapWorks no longer reads them, so the object menu and the [road menu](Roads#choosing-a-road) are quicker and shorter. **All** and **None** tick or untick a whole list.
+- The folder of the **open project** always stays in, shown ticked and greyed out: new junctions and road types go there.
+- Objects and roads the map already uses are still drawn and stay in the *In map* tabs.
+- The folder button turns **yellow** while folders are left out; its tooltip says how many.
+- The choice is kept on this computer, for each OMSI installation. New folders, such as a freshly installed add-on, are read until you untick them.
 
 ---
 

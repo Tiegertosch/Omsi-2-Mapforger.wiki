@@ -2,7 +2,7 @@
 
 OMSI maps can change over time: road works that start on a date and end on another, a building that is there from 1990 on. These are **chrono variants**. MapWorks shows the map as it looks on any date, and lets you make and change variants.
 
-![The Chrono tab of the project browser, with a date and the variants of the map](images/chrono-section.png)
+![The Chrono tab of the project browser, with a date and the variants of the map](images/chrono-section.jpg)
 
 **On this page:** [Seeing a date](#seeing-a-date) · [Making a variant](#making-a-variant) · [Editing a variant](#editing-a-variant) · [What a variant cannot take yet](#what-a-variant-cannot-take-yet)
 

@@ -1,6 +1,6 @@
 # Viewing a Map
 
-MapWorks shows a map from above and in 3D, as OMSI draws it, and can switch to a plain chart in colours. This page covers the views you can switch on the left of the bottom bar. You need no project for any of this: a map of your installation opens read-only.
+MapWorks shows a map from above and in 3D, as OMSI draws it, and can switch off its textures for a plain view. This page covers the views you can switch on the left of the bottom bar. You need no project for any of this: a map of your installation opens read-only.
 
 ![A map from above, with its ground textures, roads and objects](images/window-overview.jpg)
 
@@ -17,17 +17,15 @@ The default view shows the ground textures, roads, tracks and objects of the map
 - **Centre** (the crosshair): moves the view to the selected object or tile.
 - **Textures**, **3D**, **Routes** and **Paths**: switch those views on and off.
 
-Large maps with OMSI world coordinates, such as Berlin-Spandau, work as well. They open in the background, so the window keeps responding, and the scenery nearest the view appears first.
+Large maps, such as Berlin-Spandau, open in the same way.
 
 ---
 
 ## Textures off
 
-Switch **Textures** off and the map becomes a plain chart in colours: nothing is hidden by textures, and you can see every object's outline. The tiles are drawn plain with their outlines. The 3D view always shows textures.
+Switch **Textures** off and the map becomes a plain view: the ground is drawn without its textures, and the tiles are shown as plain tiles with their outlines. Every object and road is still drawn, so you can see where each one lies. The 3D view always shows textures.
 
 ![The same map without textures](images/view-plain.jpg)
-
-Splines, objects, trees, wires, fences, bus routes and stops each have their own colour in this view.
 
 ---
 
@@ -80,10 +78,10 @@ Objects are marked as **base game**, **DLC** or **other** (freeware, your own ob
 | What | How |
 |---|---|
 | Zoom | Mouse wheel, or the minus and plus of the bottom bar |
-| Move the view | Drag with the right or the middle mouse button |
+| Move the view | Drag an empty spot of the map with the left, right or middle mouse button |
 | Fit the whole map | **Fit** in the bottom bar |
 | Centre the selection | The crosshair in the bottom bar |
-| 3D: turn / move / zoom | Right drag / middle drag / wheel |
+| 3D: turn / move / zoom | Right drag / middle drag / wheel (the left button edits) |
 
 ---
 

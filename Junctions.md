@@ -41,8 +41,6 @@ Select a junction made in MapWorks and **drag the handle on an arm** to turn it.
 
 On a road with a median, the median ends at the junction as a **raised island** with a rounded nose and kerb. On a road with a median joined from one side only, the median and the far carriageway run straight through.
 
-![A dual road crossed by a street: the median ends in an island](images/junction-island.jpg)
-
 Where the median is wide enough, an arm can also get a **left-turn lane**: see [AI Traffic](AI-Traffic#left-turn-lanes).
 
 ---

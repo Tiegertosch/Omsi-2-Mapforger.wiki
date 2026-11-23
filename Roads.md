@@ -18,8 +18,6 @@ You need a **project** to build roads ([Getting Started](Getting-Started)). Ctrl
 
 While you point, a preview shows the road before you click; it turns red where it cannot be built, with the reason in the status line.
 
-![A road built across another: MapWorks cut both and made a crossroads](images/roads-built.jpg)
-
 ---
 
 ## Choosing a road

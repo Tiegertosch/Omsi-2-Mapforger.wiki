@@ -53,14 +53,10 @@ The panel lists the ways in text (for example `0.1>2.1`: arm 0, lane 1 to arm 2,
 
 In the lanes tool, under **Left-turn lanes**, each arm with a raised median at least 3 m wide can get a left-turn lane.
 
-![A junction on a dual road with a left-turn lane on one arm](images/ai-leftturn.jpg)
-
 - **Taper (m)** and **Storage (m)** set how long the median takes to give way and how long the lane runs at full width. They start at 20 m and 30 m.
 - **Add on arm n**, **Remove from arm n** and **Lengths above for arm n** change it, each as one undo step.
 
 The arm then reaches further out: the road is cut back to make room. A narrow island with a kerb stays beside the lane and leads back to the full median over the taper. The lane gets a lane boundary, a broken broad line along the taper and two left arrows.
-
-![The left-turn lane in 3D, with its markings](images/ai-leftturn-3d.jpg)
 
 AI traffic turning left leaves the lane next to the median at the start of the taper. Only the turn lane turns left; the other lanes go straight on or right.
 
@@ -91,8 +87,6 @@ With **Paths** on, select a road or a junction. **Traffic rules** in the inspect
 The numbers 0, 1, 2, ... are the lanes; **All** is every lane, and you can click single lanes instead. The button at the bottom (*Apply to 20 lanes*) writes the rules. **Ctrl+click** on the map adds more road pieces to the selection; **Whole road** takes every piece between two junctions. Bus lanes of your own road types keep AI cars out by themselves ([Road Types](Road-Types)).
 
 In a [chrono variant](Chrono-Variants) the rules and the right of way are written into the variant instead of the base map.
-
-![Traffic rules in the inspector](images/ai-rules.png)
 
 ---
 

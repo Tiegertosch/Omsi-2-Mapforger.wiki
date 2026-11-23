@@ -2,7 +2,7 @@
 
 The road type window makes a road of your own, or changes one that exists. You put it together from lanes, side by side, give each lane its width and surface, and save it. MapWorks writes it as an OMSI road profile, and it is chosen in the road tool, ready to build with.
 
-![The road type window: a dual road with a median, in lanes](images/builder.jpg)
+![The road type window: a new road type, with its cross-section in lanes and walks](images/builder.jpg)
 
 The window is modelled on Road Builder for Cities: Skylines II. It opens as a movable window with its own undo steps (Ctrl+Z); **Esc** closes it.
 

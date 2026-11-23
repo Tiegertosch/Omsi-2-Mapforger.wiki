@@ -43,7 +43,6 @@ Open the **Map** tab of the project browser and press **Map settings...**. The d
 
 Open a map you can edit and point near the map's **edge**: a **plus** appears beside the edge under the pointer. Click it, and a new tile is added there.
 
-![The plus beside the map's edge: click it to add a tile](images/tile-add.jpg)
 
 If **New tiles get pictures by themselves** is ticked in the [Satellite and Terrain](Satellite-and-Terrain#pictures-tab) window, it gets its aerial picture, and its heights too if you ticked *Also load terrain heights*.
 

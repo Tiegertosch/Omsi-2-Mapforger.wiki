@@ -48,7 +48,7 @@ The first time you open the window for a map it starts on **Place** while the ma
 
 ## Place tab
 
-![The Place tab on first opening: search, world map and Place the map here](images/satellite-place-first.png)
+![The Place tab on first opening: search, world map and Place the map here](images/satellite-place-first.jpg)
 
 The first thing you see is only what you need to put the map on the Earth: a search field, the world map and *Place the map here*. *Exact place* and *Fit by two points* are folded away underneath.
 
@@ -58,7 +58,7 @@ Type a town, a street or an address and press *Find* (or Enter). MapWorks asks O
 
 ### Putting the map there
 
-![The Place tab with the map placed: the white outlines are the map's tiles, the orange one is the reference tile](images/satellite-place-placed.png)
+![The Place tab with the map placed: the white outlines are the map's tiles, the orange one is the reference tile](images/satellite-place-placed.jpg)
 
 1. Press **Place the map here**. The button asks you to click.
 2. Click on the world map where the map should lie. The **orange tile**, the middle tile of your map, goes there, and the map's other tiles appear around it as white outlines. The line under *North turned* names the tile and the place: for example *Orange tile 1, 0: 47.491700°, 11.095500°*.
@@ -71,7 +71,7 @@ Placing the map again later moves it to the new spot and keeps its turn, its sca
 
 ### Exact place
 
-![Exact place unfolded: reference point, its coordinates, scale and moving the map](images/satellite-exact-place.png)
+![Exact place unfolded: reference point, its coordinates, scale and moving the map](images/satellite-exact-place.jpg)
 
 Open **Exact place: reference point, scale, moving** when the click on the world map was not exact enough. It works with a **reference point**: a point of your map (a crossing, a corner of a building) that stays where it is on the Earth while you turn and scale the map around it.
 
@@ -117,7 +117,7 @@ This is a preview. The edges of the moved pictures show, and the **terrain heigh
 
 ## Pictures tab
 
-![The Pictures tab after loading: source, size, loading and the overlay](images/satellite-pictures-loaded.png)
+![The Pictures tab after loading: source, size, loading and the overlay](images/satellite-pictures-loaded.jpg)
 
 ### Imagery
 
@@ -141,7 +141,7 @@ Under the map, a line names the source of the pictures you see, as the sources a
 
 ## Terrain tab
 
-![The Terrain tab after loading heights for one tile only: its neighbours step at the edge](images/satellite-terrain-edges.png)
+![The Terrain tab after loading heights for one tile only: its neighbours step at the edge](images/satellite-terrain-edges.jpg)
 
 Terrain heights come from open data (Mapzen Terrain Tiles on AWS Open Data: SRTM, USGS 3DEP, GMTED2010, ETOPO1, Copernicus EU-DEM and others), one height every 5 m. Single pixels that stand far off their neighbours (a pit of 200 m, say) are replaced by the median of their neighbours; every other height stays as it is.
 
@@ -163,7 +163,7 @@ If you load heights for only some tiles, their neighbours still have their old g
 
 ## More tab
 
-![The More tab: own pictures, keys, your own tile server and the disk space of the zoom copies](images/satellite-more.png)
+![The More tab: own pictures, keys, your own tile server and the disk space of the zoom copies](images/satellite-more.jpg)
 
 ### Own pictures
 

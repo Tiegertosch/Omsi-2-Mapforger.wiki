@@ -26,7 +26,7 @@ The spacing is the height between two lines.
 - **Auto** (the default) chooses the spacing from the zoom and the terrain: the closer you look, the finer the lines. The spacing follows as you zoom.
 - Or choose a fixed spacing from **0.25 m to 10 m**. A fixed spacing stays the same when you zoom.
 
-A strong line marks every few lines, so you can count the height at a glance. The legend says how many lines lie between two strong ones.
+Every few lines a strong line marks the height, so you can count it at a glance. The legend says how many lines lie between two strong lines, and how far apart they are in metres.
 
 ---
 

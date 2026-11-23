@@ -35,7 +35,7 @@ You need a **project** to change objects ([Getting Started](Getting-Started)). E
 
 Pick **Move** (W). Arrows appear on the selection: drag one to move along that axis, including **up and down**. Hold **Shift** to move in whole metres.
 
-![Two objects selected with the Move tool](images/objects-move.jpg)
+![An object selected with the Move tool: its arrows move it along the axes](images/objects-move.jpg)
 
 You can also type values in the inspector: **X**, **Y**, **Height**, **Heading**, **Pitch** and **Bank**, then press *Apply*. With several objects selected the inspector offers *Level ground under them*, *Randomize headings* (see below) and *Delete*.
 
@@ -45,7 +45,7 @@ You can also type values in the inspector: **X**, **Y**, **Height**, **Heading**
 
 Pick **Rotate** (E). From above, a round handle turns the object; in 3D, rings turn it about each axis, coloured like the axes. Hold **Shift** for steps of 15°.
 
-![Rotating a house in 3D](images/objects-rotate.jpg)
+![Rotating a tree in 3D: the rings turn it around its axes](images/objects-rotate.jpg)
 
 MapWorks turns objects as OMSI does: first bank, then pitch, then heading. A positive pitch lowers the front.
 

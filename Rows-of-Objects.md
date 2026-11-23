@@ -12,7 +12,7 @@ You need a **project** ([Getting Started](Getting-Started)). Ctrl+Z takes a row 
 
 ## Laying a row
 
-1. Press **T**. The *Rows along roads* panel and the object library open.
+1. Press **T**. The Objects window opens in its *Rows* mode, with the object library.
 2. Click an **object** in the library: the object the row is made of.
 3. **Point at a road.** A preview shows where the objects would stand; the row lies on the side of the pointer.
 4. **Click** to lay the row. By default a click lays it along the **whole road**, from junction or free end to junction or free end, evenly spaced. The status line says how many objects it laid.

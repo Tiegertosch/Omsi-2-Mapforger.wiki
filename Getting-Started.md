@@ -45,7 +45,7 @@ Saving is safe: every file is written to a temporary file first, so an interrupt
 ## A first session
 
 1. **Open an OMSI map** (card *Open OMSI map*) and choose its `global.cfg`, for example in `maps\Grundorf`. The map opens from above; zoom with the mouse wheel and move the view by dragging with the right or the middle mouse button. See [Viewing a Map](Viewing-a-Map).
-2. Look around: switch *3D*, *Routes* and *Paths* in the view bar, or run **Tools > Map check** ([Checking a Map](Checking-a-Map)).
+2. Look around: switch *3D*, *Routes* and *Paths* in the bottom bar, or run **View > Check map...** ([Checking a Map](Checking-a-Map)).
 3. To change anything, press **File > Save map project as...** and choose where the project goes. The status line shows the project in its right corner.
 4. Edit: pick a tool from the toolbar at the bottom, for example the road tool ([Roads](Roads)) or the object tools ([Objects](Objects)). Ctrl+Z undoes every change.
 5. Press **File > Export to OMSI...**. MapWorks suggests the folder; the exported map is what you drive in openOMSI or OMSI 2.

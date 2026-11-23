@@ -197,7 +197,7 @@ When you zoom in far, MapWorks shows the **full-size picture** of the tiles near
 ## Seeing the result
 
 - **From above**: the aerial pictures lie over the ground and under the roads and objects. Zoom in and the pictures stay sharp.
-- **In 3D**: switch on **3D** in the view bar. The pictures follow the terrain when heights are loaded.
+- **In 3D**: switch on **3D** in the bottom bar. The pictures follow the terrain when heights are loaded.
 - **Hide or fade them** with *Show* and the slider on the Pictures tab when you want to see the map's own ground textures.
 
 ![A map from above with the aerial pictures under the roads and objects](images/satellite-overlay-2d.jpg)

@@ -1,10 +1,10 @@
 # Terrain
 
-Press **G** and shape the ground with brushes: raise hills, dig a lake, lay a ramp. The tool is modelled on openMapper. For real heights from the world, see [Satellite and Terrain](Satellite-and-Terrain#terrain-tab).
+Press **G** and shape the ground with brushes: raise hills, dig a lake, lay a ramp. The tool is modelled on openMapper. For real heights from the world, see [Satellite and Terrain](Satellite-and-Terrain#terrain-tab). To see the shape of the ground before you shape it, switch on the [contour lines](Contour-Lines).
 
 ![The terrain tool in 3D, with the brush ring over the ground](images/terrain-tool.jpg)
 
-**On this page:** [The brushes](#the-brushes) · [Ramp](#ramp) · [Water](#water) · [Level ground](#level-ground) · [Height maps](#height-maps) · [Exporting the terrain of a tile](#exporting-the-terrain-of-a-tile) · [Roads stay fitted](#roads-stay-fitted)
+**On this page:** [The brushes](#the-brushes) · [Ground textures](#ground-textures) · [Ramp](#ramp) · [Water](#water) · [Level ground](#level-ground) · [Height maps](#height-maps) · [Exporting the terrain of a tile](#exporting-the-terrain-of-a-tile) · [Roads stay fitted](#roads-stay-fitted)
 
 You need a **project** ([Getting Started](Getting-Started)). Every stroke is one undo step.
 
@@ -27,6 +27,21 @@ Choose a brush in the *Terrain* panel, then **hold the left mouse button over th
 Two sliders set the brush: **Radius** (3 to 150 m) and **Strength** (how fast it works while the button is held).
 
 **The ground never rises through a road beside it.**
+
+---
+
+## Ground textures
+
+The **Paint** tab of the terrain window paints the ground textures of the map with a brush from 1 m across:
+
+- **Paint** lays the chosen texture on and takes textures painted over it away under the brush.
+- **Erase** takes the chosen texture away, so the one beneath shows.
+- **Soften** blurs the edge of the chosen texture for a soft transition.
+- **Hardness** sets how much of the brush's radius paints fully; the rest fades out.
+- **Cover tile** turns the pointer into a paint bucket: click a tile to cover it completely with the chosen texture. **Clear tile** takes the texture off a tile the same way. Click the button again or press **Esc** to stop.
+- **Add texture...** adds a texture from the Texture folder of your OMSI installation to this map.
+
+The texture tiles of the tab show the textures the map uses; click one to choose it.
 
 ---
 

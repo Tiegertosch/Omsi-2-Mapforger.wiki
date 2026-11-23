@@ -4,7 +4,7 @@ Houses, trees, signs, street furniture: everything you place on a map is an **ob
 
 ![The object library with the objects used in this map](images/objects-library.jpg)
 
-**On this page:** [The tools](#the-tools) · [Selecting](#selecting) · [Moving](#moving) · [Turning](#turning) · [The object library](#the-object-library) · [Choosing the folders](#choosing-the-folders) · [Placing](#placing) · [Random heading](#random-heading) · [Copying and pasting](#copying-and-pasting) · [Attached objects](#attached-objects) · [Variable parent](#variable-parent) · [Models only the editor shows](#models-only-the-editor-shows) · [Deleting](#deleting) · [Across tile borders](#across-tile-borders)
+**On this page:** [The tools](#the-tools) · [The objects list](#the-objects-list) · [The right-click menu](#the-right-click-menu) · [Selecting](#selecting) · [Moving](#moving) · [Turning](#turning) · [The object library](#the-object-library) · [Choosing the folders](#choosing-the-folders) · [Placing](#placing) · [Random heading](#random-heading) · [Copying and pasting](#copying-and-pasting) · [Attached objects](#attached-objects) · [Variable parent](#variable-parent) · [Models only the editor shows](#models-only-the-editor-shows) · [Deleting](#deleting) · [Across tile borders](#across-tile-borders)
 
 You need a **project** to change objects ([Getting Started](Getting-Started)). Every change can be undone with Ctrl+Z and redone with Ctrl+Y.
 
@@ -130,6 +130,32 @@ MapWorks does not check whether the parent is the right kind of element, such as
 ## Models only the editor shows
 
 Some objects are made for OMSI's editor and the game does not show them: the box of an [entry point](Entry-Points), bus stop markers, car parks and sound fields. MapWorks draws them see-through, as OMSI's own editor does, so you can find and place them.
+
+---
+
+## The objects list
+
+The **Objects** button of the bottom bar lists every object placed on the map, with a search. It opens as a popup above the bar.
+
+![The Objects popup, grouped by type](images/objects-list.jpg)
+
+- **Find an object** filters the list. Type part of a file name or folder, an ID, or a tile such as `2,-1`; several words must all match.
+- **By type**, **By tile** and **Flat** group the list: one group per object file, the most used first; one group per tile; or one list by name.
+- **Base game**, **DLC** and **Other** show or hide the objects of each origin. *Other* means freeware, your own objects and add-ons bought outside Steam. **Settings** can hide DLC content in every list except the map's own; see [Languages](Languages) for the other settings.
+- Click an object to select it and show it in the map. The line of a group shows how many objects it holds.
+
+---
+
+## The right-click menu
+
+Right-click an object, a spline, a tile or a row to open its menu, at the place of the pointer. The entries depend on what you clicked:
+
+- **Objects:** *Properties...*, *Copy*, *Duplicate*, *Level ground*, *Randomize headings*, *Labels...*, *Change type...*, *Delete*. A junction also offers *Markings...*, *Traffic rules...*, *Lanes...* and *Traffic lights...*; an entry point offers *Rename entry point...* and *Delete entry point*; a bus stop offers *Rename bus stop...*.
+- **Splines (roads):** *Heights...* and *Delete spline*; in a chrono variant *Delete in variant* and *Change type in variant...*.
+- **Rows:** *Edit row* and *Delete row*.
+- **Tiles:** *Tile properties...*, *Paste here* and *Revert tile edits*.
+
+An entry that cannot be used right now is greyed out, and the menu says why, for example that only junctions made with MapWorks can be changed, or that the map is read-only.
 
 ---
 

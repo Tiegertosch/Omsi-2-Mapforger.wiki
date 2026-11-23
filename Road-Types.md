@@ -1,10 +1,10 @@
 # Road Types
 
-The road builder makes a road of your own. You put it together from lanes, side by side, give each lane its width and surface, and save it. MapWorks writes it as an OMSI road profile, and it appears under *My roads* in the road menu, ready to build with.
+The road type window makes a road of your own, or changes one that exists. You put it together from lanes, side by side, give each lane its width and surface, and save it. MapWorks writes it as an OMSI road profile, and it is chosen in the road tool, ready to build with.
 
-![The road builder: a dual road with a median, in lanes](images/builder.jpg)
+![The road type window: a dual road with a median, in lanes](images/builder.jpg)
 
-The builder is modelled on Road Builder for Cities: Skylines II.
+The window is modelled on Road Builder for Cities: Skylines II. It opens as a movable window with its own undo steps (Ctrl+Z); **Esc** closes it.
 
 **On this page:** [Opening the builder](#opening-the-builder) · [Lanes](#lanes) · [Lines and surfaces](#lines-and-surfaces) · [Rows along a lane](#rows-along-a-lane) · [Saving](#saving) · [Changing a type](#changing-a-type) · [Starting from a road that exists](#starting-from-a-road-that-exists)
 
@@ -12,7 +12,9 @@ The builder is modelled on Road Builder for Cities: Skylines II.
 
 ## Opening the builder
 
-In the road tool (R), choose **New road type...** in the road menu. The builder opens as a bar of lanes, with the choices for the lane you picked below it.
+Choose **View > Road builder...** from the menu bar, or **New road type...** in the road menu of the road tool (R). The window opens with the **cross-section** of the road in the middle: a clickable drawing of its lanes. Click a lane to choose it; its properties are shown beside the drawing. To start from a template, pick one from the grid, which shows a preview of each.
+
+To change a road type that exists, open its window from the road tool's menu; the title then reads *Edit* and the name of the type. The window shows which splines of the map use it before you save.
 
 ---
 

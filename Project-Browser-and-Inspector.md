@@ -1,69 +1,70 @@
 # Project Browser and Inspector
 
-The two panels that float over the map: the **project browser** on the left says what the map holds, the **inspector** on the right shows and changes what you selected. Both are split into tabs and folds, so you see one thing at a time instead of scrolling.
+The lists of the map are in the bottom bar, and the **inspector** shows and changes what you selected. Lists open as popups above the bar; the inspector floats next to the selected element. Both are split into tabs and folds, so you see one thing at a time instead of scrolling.
 
-![The project browser with its tabs, and the inspector with a selected object](images/project-tiles.png)
+![The Tiles popup of the bottom bar, with the tiles of the map](images/project-tiles.jpg)
 
-**On this page:** [The project browser](#the-project-browser) · [The inspector](#the-inspector) · [Folding the panels away](#folding-the-panels-away)
+**On this page:** [The lists](#the-lists) · [The inspector](#the-inspector) · [Showing and hiding](#showing-and-hiding)
 
 ---
 
-## The project browser
+## The lists
 
-At the top it always shows the **name of the map**, how many tiles, objects, splines and connections it has, and warnings, such as tiles that are missing. Below that, tabs show one thing at a time. A tab that has nothing to show is left out, and the tab you chose stays when the panel is drawn again.
+Each button of the bottom bar opens its list as a popup above the bar. The popup of the tiles has tabs at its top, and the others open one list each:
 
-| Tab | What it shows |
+| List | What it shows |
 |---|---|
-| **Tiles** | The list of tiles with their number of objects and splines. A tile marked *edited* has changes in your project. Click a tile to select it. The field **Find a tile** filters the list by coordinates such as `2,-1` or by part of a file name. |
-| **Map** | The map's description, and the **Map settings...** button; see [Map Tiles and New Maps](Map-Tiles-and-New-Maps#changing-the-settings-of-a-map). |
-| **Entries** | The entry points of the map, and a place to make new ones; see [Entry Points](Entry-Points). |
+| **Tiles** | The tiles of the map with their number of objects and splines. A tile marked *edited* has changes in your project. Click a tile to select it. The field **Find a tile** filters the list by coordinates such as `2,-1` or by part of a file name. |
+| **Objects** | Every placed object, grouped by type, tile or as a flat list, with a search. See [Objects](Objects#the-objects-list). |
+| **Paths** | The AI paths of roads, footpaths and rail, and how many of each have an open end. See [AI Traffic](AI-Traffic#paths). |
+| **Lines** | The bus and rail lines with their stops and trips. Click a line to highlight it on the map. The timetable and the vehicle groups open from here; see [Timetables](Timetables). |
 | **Chrono** | The chrono variants and the date you look at; see [Chrono Variants](Chrono-Variants). |
-| **Lines** | The bus lines of the map with their stops and trips. Click a line to highlight it on the map; see [Viewing a Map](Viewing-a-Map). |
-| **Paths** | The AI paths of roads, footpaths and rail, and how many of each have an open end; see [AI Traffic](AI-Traffic#paths). |
+| **Map** | Name, size, the settings of the map (*Map settings...*), the parking list and the traffic curves; see [Map Tiles and New Maps](Map-Tiles-and-New-Maps#changing-the-settings-of-a-map). |
 
-The **Routes** and **Paths** buttons of the view bar open their tab by themselves.
+The **Routes** and **Paths** buttons of the view bar show their data on the map at the same time. A popup closes with its cross, with **Esc**, or by clicking its button again.
 
-![The Entries tab](images/project-entries.png)
+![The Objects popup, grouped by type](images/objects-list.jpg)
 
 ---
 
 ## The inspector
 
-The header is one line: the **name of the tile** and how much it holds (*Objects 240 · Splines 4 · Connections 5*). With nothing selected, the inspector shows the tile. With something selected it has two tabs: **Selection** and **Tile**.
+With nothing selected, the inspector shows the tile. With something selected it shows that element, and it has two tabs: **Selection** and **Tile**. At the top it always names the element or the tile.
 
-![The Selection tab: a selected object](images/inspector-selection.png)
+The inspector is compact and stands at the selected element, in the view from above and in 3D. It follows the element when you move, zoom or turn the view. **Settings > Keep the inspector at the right edge** puts it back at the right edge of the window.
 
 ### Selection
 
-The selected object, spline or group, with its values in compact rows: **X**, **Y** and **Height** in one line, **Heading**, **Pitch** and **Bank** in the next. Settings that belong together sit in **groups that fold**. Click a group's title to open or close it; MapWorks remembers which are open.
+The selected object, spline or group, with its values: **X**, **Y** and **Height** in one line, **Heading**, **Pitch** and **Bank** in the next. Settings that belong together sit in **groups that fold**. Click a group's title to open or close it; MapWorks remembers which are open.
 
 | Group | What is in it |
 |---|---|
 | **Type and labels** | *Change type...* and the text lines of an object; see [Objects](Objects#attached-objects). |
 | **Variable parent** | The element an object takes its data from, such as the crossing of a traffic light; see [Objects](Objects#variable-parent). |
 | **Heights** | The heights of both ends of a spline. |
-| **Cant and skew** | The banking and skew of a spline; see [Roads](Roads#changing-roads). |
-| **Texture and mirroring** | *Mirrored* and *Tex. offset* of a spline; see [Roads](Roads#changing-roads). |
+| **Cant and skew** | The banking and skew of a spline, with *Apply cant and skew*; see [Roads](Roads#changing-roads). |
+| **Texture and mirroring** | *Mirrored* and the texture offset of a spline; see [Roads](Roads#changing-roads). |
 | **Traffic rules** | Speed, amount of traffic, who may use the lanes, no overtaking; see [AI Traffic](AI-Traffic#traffic-rules). |
 | **AI paths** | The paths of the selected piece. |
 
-**Apply**, **Level ground** and **Delete** stay in a bar at the bottom of the panel, so you do not have to scroll to them. A value you changed counts only after you press *Apply*.
+**Apply**, **Level ground** and **Delete** stay in a bar at the bottom of the panel. A value you changed counts only after you press *Apply*.
 
 ### Tile
-
-![The Tile tab](images/inspector-tile.png)
 
 - The tile's **file**, and the lowest and highest height of its **terrain**.
 - **Export terrain as .x...**: see [Terrain](Terrain#exporting-the-terrain-of-a-tile).
 - **Water**: *Add water* at the height you type, change the height later, or remove the water; see [Terrain](Terrain#water). **Delete tile** removes the tile; see [Map Tiles and New Maps](Map-Tiles-and-New-Maps#deleting-a-tile).
+- **Tile properties...** and **Revert tile edits** in the right-click menu of a tile; see [Map Tiles and New Maps](Map-Tiles-and-New-Maps).
 - The picture on the ground of the tile; see [Satellite and Terrain](Satellite-and-Terrain).
-- **Find by ID or name** finds an object or spline of this tile by its ID or by part of its file name. It helps with things hidden under others, or named in a message of the map check. Click a hit to select it. At most ten hits are shown; narrow the search to see the rest.
+- **Find by ID or name** finds an object or spline of this tile by its ID or by part of its file name. Click a hit to select it.
 
 ---
 
-## Folding the panels away
+## Showing and hiding
 
-The arrow at the top of each panel folds it away, so the map has the whole window. **View > Project browser** and **View > Inspector** bring them back. See [The Window](The-Window).
+- The **close** cross of the inspector hides it. Select something again, or use **Inspector** in the View menu, to bring it back.
+- The **Inspector** can also be opened at the right edge of the window instead of at the element; see the setting above.
+- A popup of the bottom bar is closed by its cross or by clicking its button again.
 
 ---
 

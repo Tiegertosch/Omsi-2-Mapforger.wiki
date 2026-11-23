@@ -1,6 +1,6 @@
 # Checking a Map
 
-**Tools > Map check** reads the whole loaded map and writes a report on it, topic by topic. Use it on a map you have just made or changed, or on a map from somebody else before you drive it.
+**View > Check map...** reads the whole loaded map and writes a report on it, topic by topic. Use it on a map you have just made or changed, or on a map from somebody else before you drive it.
 
 ![The map check report](images/check-report.png)
 
@@ -11,7 +11,7 @@
 ## Running the check
 
 1. Open a map. Any map will do: reading it changes nothing.
-2. Choose **Tools > Map check**. A window lists the topics with a short result each, marked **OK**, as a note, or as a problem.
+2. Choose **View > Check map...**. A window lists the topics with a short result each, marked **OK**, as a note, or as a problem.
 3. Press **Copy report** to put the whole report on the clipboard, for a message or a [bug report](Reporting-a-Bug). **Close** closes the window.
 
 The check works on the map as it is now, including your changes in the project. It can take a moment on a large map.

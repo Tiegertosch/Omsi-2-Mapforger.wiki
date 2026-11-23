@@ -4,7 +4,7 @@ AI cars, buses, trucks and pedestrians follow **paths** that come with roads and
 
 ![The AI paths of a crossroads: roads, footpaths and their direction](images/ai-paths.jpg)
 
-**On this page:** [Paths](#paths) · [Right of way (Priority)](#right-of-way-priority) · [Lane connections (Lanes)](#lane-connections-lanes) · [Left-turn lanes](#left-turn-lanes) · [Traffic rules](#traffic-rules)
+**On this page:** [Paths](#paths) · [Right of way (Priority)](#right-of-way-priority) · [Lane connections (Lanes)](#lane-connections-lanes) · [Left-turn lanes](#left-turn-lanes) · [Traffic rules tool](#traffic-rules-tool) · [Traffic rules](#traffic-rules)
 
 ---
 
@@ -63,6 +63,19 @@ The arm then reaches further out: the road is cut back to make room. A narrow is
 ![The left-turn lane in 3D, with its markings](images/ai-leftturn-3d.jpg)
 
 AI traffic turning left leaves the lane next to the median at the start of the taper. Only the turn lane turns left; the other lanes go straight on or right.
+
+---
+
+## Traffic rules tool
+
+Press **V** or choose the **Traffic rules** tool. Pick a sign in its options, then click or drag it onto the map:
+
+- **Onto a junction arm**: *Priority road* (StVO 306: the arm's paths straight on and to the right go first), *Yield* (StVO 205: every path of the arm lets the others go first) or *Normal*, which takes a sign off the arm.
+- **Onto a road piece**: a **speed limit** (StVO 274, in km/h, for vehicles on every lane), or an **overtaking ban** (StVO 276). **Clear** takes the speed limit or the ban off the piece; the other rules stay.
+- **Scope**: *This piece* puts the rule on the road piece under the pointer. *Whole road* puts it on every piece of the road you point at, from junction to junction or to a free end.
+- **Custom speed** uses the speed typed in the options.
+
+The button *Clear junction* takes the right-of-way rules off every arm of a junction, as one undo step. Esc closes the tool's window.
 
 ---
 

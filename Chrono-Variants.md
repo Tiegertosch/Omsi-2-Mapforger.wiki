@@ -54,7 +54,7 @@ This works in a variant and in the base map. In a variant the change is written 
 
 ### Traffic rules and right of way
 
-With **Paths** on, the **Traffic rules** of the inspector and the **Priority** tool work in a variant too. They write rules into the variant and switch the base map's rules off for the lanes you changed; editing the same lanes again replaces your earlier change. See [AI Traffic](AI-Traffic).
+With **Paths** on, the **Traffic rules** of the inspector and the **Traffic rules tool** (V) work in a variant too. They write rules into the variant and switch the base map's rules off for the lanes you changed; editing the same lanes again replaces your earlier change. See [AI Traffic](AI-Traffic).
 
 ### Road types and deleting roads
 

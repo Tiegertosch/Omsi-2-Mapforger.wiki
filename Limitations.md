@@ -8,11 +8,12 @@ MapWorks is under active development. This page lists what it cannot do yet, so 
 
 ## Not yet
 
-- **Timetables** can be inspected but not edited. The *Routes* view shows them, and the [map check](Checking-a-Map) reads them.
+- **Timetables** can be edited for the map's own lines, and the [map check](Checking-a-Map) reads them. A chrono variant cannot change the stops, connections and trips of its own timetable yet. See [Timetables](Timetables).
 - **Chrono variants** take objects, their types and labels, traffic rules, right of way, road types, new roads and the lines they switch off. Junctions, lane connections, terrain and the stops, connections and trips of a variant's timetable cannot be edited yet. New roads in a variant stand alone, without junctions or parallel roads. See [Chrono Variants](Chrono-Variants).
 - **Parallel roads** are not yet built round a rounded corner into junctions, nor where the road ends on a road, junction or connection point. See [Roads](Roads#parallel-roads).
 - **Two carriageways with their own junctions** need about 30–35 m from carriageway middle to middle. Narrower medians use one road with an island and, if wanted, a left-turn lane. See [Junctions](Junctions).
 - **Tracks** run straight through junctions made in MapWorks. Turning tracks are not made yet.
+- **Traffic lights and timetables** are checked in MapWorks, and their results have not all been run in openOMSI yet. Test a crossing or a line there before you rely on it. See [Traffic Lights](Traffic-Lights) and [Timetables](Timetables).
 - **New maps with real-world coordinates:** the *New map* dialog cannot make a map on the Earth yet. Existing maps that lie on the Earth by themselves (such as Berlin-Spandau) work, and any other map can be placed exactly. See [Satellite and Terrain](Satellite-and-Terrain).
 - **Google pictures** are not offered: Google gives no satellite pictures to accounts billed in the European Economic Area, does not allow storing them, and charges for every session.
 

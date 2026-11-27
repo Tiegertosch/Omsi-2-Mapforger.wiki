@@ -44,6 +44,8 @@ The check works on the map as it is now, including your changes in the project. 
 
 The rail topic reads the rail paths of the map and its switches, and checks them against the signal routes. Each finding names the element and the tile, and most name the route they affect. A finding is a **warning** or an **error**; the summary counts both.
 
+![The rail paths and switches topic in the map check, Berlin-Spandau](images/check-rail-paths.png)
+
 | Finding | What it means | What to do |
 |---|---|---|
 | A rail path ends without track going on, and a signal route runs over it. No other rail end lies within 10 m. | The route runs into the end of the track: a missing piece, or the real end of the line. | Check the end. If track should continue, lay the missing piece; if the line really ends here, shorten or delete the route. |

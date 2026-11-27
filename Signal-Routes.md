@@ -18,6 +18,8 @@ The **Signal routes** button of the bottom bar opens the list of every route of 
 
 A route with a finding has a yellow edge and shows its first finding in yellow; hover over it for all of them. Routes that you have changed are marked **edited**. Right-click a signal with a route on the map and choose **Signal routes...**: the list then shows only the routes of that signal, and a chip *Signal n* removes that limit again.
 
+![The signal route list with route 20 selected](images/signal-routes-popup.png)
+
 ---
 
 ## Showing a route
@@ -31,6 +33,8 @@ While the list is open, every signal with a route carries a small ring.
 ## Editing a route
 
 Select a route in the list. Its detail box has fields for the changes; they are only offered on a map you can edit (not in a chrono variant's view).
+
+![Route 15 with its edit fields in the detail box](images/signal-routes-edit.png)
 
 | Field | What it sets |
 |---|---|
@@ -67,6 +71,8 @@ A new route is planned in the **New route...** window, which you open from the l
 6. Set the **Aspect** (**Automatic** gives reduced speed with a speed limit and proceed without one), the **Distant signal**, the **Next signal** and the **Speed limit**. The distant and next signal are filled in when the map already has them for this signal or its end.
 7. Press **Create route**. The route is written into `signalroutes.cfg`, and **Undo** takes it back.
 
+![The plan of a new route with its list of ways](images/signal-routes-plan.png)
+
 If no way is found, the window gives the reason. Typical causes are a gap in the track, a target behind the signal, or track that does not connect. A search that gives up on a very large network asks you to choose a nearer target. Finding the track needs the object and spline files of your OMSI installation; without them the window says so.
 
 ---
@@ -75,8 +81,12 @@ If no way is found, the window gives the reason. Typical causes are a gap in the
 
 A switch has a branch for each of its positions. MapWorks shows them in both the view from above and in 3D:
 
-- **Select a switch** to see its branches and the position each one takes. The inspector shows the number of positions of the switch.
-- A **selected route** marks the switches it passes, with the position it needs, as **switch → n** in the route's detail.
+- **Select a switch** to see its branches and the position each one takes, numbered on the map. The inspector shows the number of positions of the switch.
+- A **selected route** marks the switches it passes on the map with the position it needs, as **switch → n**.
+
+![A selected switch with the numbers of its positions](images/signal-routes-switch.png)
+
+![A route with its switch marks](images/signal-routes-marks.png)
 
 The route does not set the switch: the trains set their switches themselves, as OMSI does. What a route needs is shown, so you can check that the track is laid for it. The map check reports switches and rail paths that cannot work; see [Checking a Map](Checking-a-Map#rail-paths-and-switches).
 

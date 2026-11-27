@@ -73,6 +73,10 @@ The **Chrono** tab lists *Lines switched off by this variant*. A ticked line is 
 
 ---
 
+An export writes all new, edited and deleted chrono variants of the map.
+
+---
+
 ## What a variant cannot take yet
 
 A variant takes objects, their types and labels, traffic rules and right of way, road types, new roads, deleting roads, and switched-off lines. Everything else stays with the base map: **junctions, lane connections, road types of your own, terrain, parallel roads**, and the **stops, connections and trips of the timetable**. If you try, the status line says to choose *Base map* first. See [Limitations](Limitations). The map check ([Checking a Map](Checking-a-Map)) reads existing variants and reports problems in them.

@@ -20,7 +20,7 @@ The dialog has these parts:
 | **Land** | The **size in tiles** (1×1, 2×2, 3×3, 4×4, 5×5, 7×7 or 9×9) and the **ground height** (m) of all terrain. Roads and objects built later follow it. |
 | **Traffic** | Whether traffic keeps **right** or **left**; how busy the streets are (**Cars**) and how many passengers wait at stops (**Passengers**), as factors on the template's daily curve; and **Real rail**, where trams and trains follow the switches of their tracks. |
 | **Era and fares** | The first and last **years** a timetable may be set in, the **year offset** (added to today's year when the game starts at the real date; Berlin-Spandau has -25 for the 1980s), the **money** system and the **ticket** pack. |
-| **Seasons** | *As template*, *Snowy winter*, *Mild winter* or *Summer only*. |
+| **Seasons** | *As template*, *Snowy winter*, *Mild winter* or *Summer only*, or your own list: add, remove and change each season (its kind and its first and last day). A new season starts the day after the last one; overlapping seasons are reported. |
 | **Ground texture (all tiles)** | Pick one of the ground textures of your installation, shown as small pictures, for all tiles. Without a choice the template's ground stays. |
 
 Press **Create**. The map opens ready to edit, and a project is made for it under `Documents\OMSI MapWorks\Projects`. Maps you make with MapWorks are yours: they export back into their own folder ([Saving and Exporting](Saving-and-Exporting)).

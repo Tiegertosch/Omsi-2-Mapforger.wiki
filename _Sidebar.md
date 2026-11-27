@@ -24,6 +24,7 @@
 - [AI Traffic](AI-Traffic)
 - [Traffic Lights](Traffic-Lights)
 - [Timetables](Timetables)
+- [Signal Routes](Signal-Routes)
 
 **Scenery and terrain**
 - [Objects](Objects)

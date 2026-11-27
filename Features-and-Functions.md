@@ -39,6 +39,7 @@ Everything OMSI MapWorks can do, with a page for each part. Every tool says in t
 | **[Traffic Lights](Traffic-Lights)** | The signal groups, the timeline, phases, checks, the assistant and the signal heads of a crossing. |
 | **[Pedestrian Crossings](Pedestrian-Crossings)** | Crossings on a junction arm, cut into a road, and the zebra marking. |
 | **[Timetables](Timetables)** | The line tool, the timetable editor, renaming and deleting lines and trips, vehicles and depots. |
+| **[Signal Routes](Signal-Routes)** | The routes of the rail signals: the list, showing and editing them, creating new ones, and the switches they pass. |
 | **[Rows of Objects](Rows-of-Objects)** | Lamps, trees, bollards and parking spaces along a road. |
 | **[Terrain](Terrain)** | Brushes, ramps, water, ground textures, height maps, exporting a tile as a mesh. |
 | **[Map Tiles and New Maps](Map-Tiles-and-New-Maps)** | Starting a map, its settings, adding and deleting tiles. |

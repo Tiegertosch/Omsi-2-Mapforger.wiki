@@ -33,6 +33,7 @@ The bar holds three groups:
   - **Objects**: every placed object, with a search and groups ([Objects](Objects#the-objects-list)).
   - **Paths**: the AI paths ([AI Traffic](AI-Traffic#paths)).
   - **Lines**: the bus and rail lines, with the timetable and vehicle groups ([Timetables](Timetables)).
+  - **Signal routes**: the routes of the rail signals, with their track and signals ([Signal Routes](Signal-Routes)).
   - **Chrono**: the variants of the map and their dates ([Chrono Variants](Chrono-Variants)).
   - **Map**: name, size, settings, parking list and traffic curves ([Map Tiles and New Maps](Map-Tiles-and-New-Maps)).
   - **Topology**: the contour lines ([Contour Lines](Contour-Lines)). A click switches them on or off; the right-click opens their settings.
